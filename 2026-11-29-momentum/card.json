@@ -2,7 +2,7 @@
   "output": "card.png",
   "kicker": "WHIP DATA \u00b7 NOV. 27 TO NOV. 28",
   "headline": "ISSUE MOMENTUM",
-  "headline_accent": "GUN BANS, ASYLUM HEAT UP",
+  "headline_accent": "ASSAULT WEAPONS, ASYLUM HEAT UP",
   "dek": "Online heat, day over day, across 60 issues.",
   "graphic": {
     "type": "momentum",
@@ -56,8 +56,8 @@
             "Grocery inflation & price gouging"
           ],
           [
-            "DOWN 15%",
-            "Critical infrastructure attacks & outages"
+            "DOWN 12%",
+            "Cyberattacks & ransomware"
           ]
         ]
       }

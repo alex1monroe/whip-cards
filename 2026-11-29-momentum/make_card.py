@@ -32,6 +32,12 @@ def build_html(data):
     if old not in html:
         raise SystemExit("v4 kicker tag not found in HTML")
     html = html.replace(old, lockup, 1)
+    # Keep the longer accent on two balanced lines (avoid an orphaned "HEAT UP").
+    html = html.replace(
+        "ASSAULT WEAPONS, ASYLUM HEAT UP",
+        "ASSAULT WEAPONS,<br>ASYLUM HEAT UP",
+        1,
+    )
     css = (
         f".lockup{{display:inline-flex;align-items:stretch;font-family:'Archivo Black',sans-serif;"
         f"letter-spacing:.14em;line-height:1;width:max-content;font-size:16px;margin-bottom:10px}}"
