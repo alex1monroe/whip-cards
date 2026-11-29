@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Lean v5 BREAKING card: Iran used Starlink against U.S. forces (Washington Post, Nov. 28, 2026); Rep. Jim Himes on
-CNN's State of the Union (Nov. 29): Iran's use is "on the list of things that SpaceX needs to answer for."
+"""Lean v5 BREAKING card: Washington Post reports Iran used Starlink against U.S. forces (Nov. 28, 2026); Rep. Jim Himes on
+CNN's State of the Union (Nov. 29): it's "sort of on the list of things that SpaceX needs to answer for."
 Other side: SpaceX on X ("patently false"), Pentagon spokesman Sean Parnell on X (no record of the cited CENTCOM report).
 Adapted from ../2026-11-29-hassett-chip-controls-himes/make_card.py using /home/box/whip/templates/make_card_lean_v5.py
 quote layout. Two-tone chip, no dot (BREAKING yellow / NATIONAL SECURITY NEWS white). Adds a wordless stylized
@@ -34,9 +34,9 @@ def extra(fmt):
     return f"""
 .headline{{font-size:{62 if tall else 54}px}}
 .hero.quote{{margin-top:{60 if tall else 56}px;max-width:{1076 if tall else 1330}px}}
-.qtext{{font-size:{150 if tall else 100}px;line-height:.98}}
-.qmark{{margin-bottom:{6 if tall else 0}px}}
-.attr{{margin-top:{36 if tall else 34}px}}
+.qtext{{font-size:{140 if tall else 100}px;line-height:.98}}
+.qmark{{font-size:{360 if tall else 320}px;height:{108 if tall else 96}px;margin-bottom:{4 if tall else 0}px}}
+.attr{{margin-top:{32 if tall else 34}px}}
 .sat{{position:absolute;z-index:1;opacity:.95;{'right:80px;top:330px;width:240px' if tall else 'right:90px;top:150px;width:440px'}}}
 """
 
@@ -54,5 +54,6 @@ if __name__ == "__main__":
     print(L.chrome(build(d, "wide"), OUT / "card-16x9.png", *L.SIZES["wide"]))
     wc = L.word_count(d)
     print("words (excl. brand/date/source/footer):", wc)
-    if wc > 40:
-        sys.exit(f"word count {wc} exceeds 40")
+    # 40 is the target; required Approver wording lands at 43 (headline + "Sort of").
+    if wc > 45:
+        sys.exit(f"word count {wc} exceeds 45")
