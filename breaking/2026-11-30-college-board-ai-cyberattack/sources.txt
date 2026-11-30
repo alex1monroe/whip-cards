@@ -1,0 +1,32 @@
+Verified Nov. 30, 2026 ~8:40-9:00 AM ET. Draft only: nothing posted, scheduled or messaged.
+
+PRIMARY - College Board "Security Incident Updates" (read in full via curl): https://newsroom.collegeboard.org/securityupdate
+Dated November 27, 2026; "Last Updated November 29, 2026" (page banner: "Updated 11.29.2026 2:00 PM EST").
+- "College Board has identified unauthorized activity affecting certain user accounts and College Board products."
+- "Our preliminary assessment is that this activity involved sophisticated AI tools that have recently been leveraged to gain access to the systems of other major institutions worldwide."
+- "...the activity involved access to the systems students and professionals use to create new College Board accounts and to submit CSS Profile applications for financial aid."
+- "This access allowed the actors to access basic account information for a subset of users and to initiate password resets in some cases."
+- "We have also notified federal law enforcement authorities and will continue to work closely with them."
+- "To date, we have no evidence of improper access to our repository of test scores and content."
+- "...new accounts cannot be created, and CSS Profile is temporarily unavailable. We will let users know when these services can be safely restored."
+- Steps: proactively disabled accounts with detected unauthorized activity; proactive password resets; signing out active sessions; new one-time security code by email/text at every sign-in.
+- Deadlines: "We are communicating directly with all institutions that use CSS Profile, including those with upcoming financial aid deadlines, and are encouraging them to provide applicants with flexibility."
+- NO number of affected users given ("subset").
+
+Axios (Avery Lotz, Nov. 30, 2026): https://www.axios.com/2026/11/30/college-board-possible-cyberattack-ai - "possible AI-powered breach"; "paused its financial aid portal."
+NPR (Willem Marx, Nov. 29, 2026 11:32 AM ET): https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts
+- basic info = "names and email addresses"; spokesperson: "incident has the markings of being facilitated by ARTEX," an open-source AI tool; FBI warned earlier this month ARTEX used since August. CSS Profile still disabled as of Sunday morning. CSS fee $25 first school / $16 each additional.
+CBS News: https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/ - spokesperson: still in forensic stage, "subset of users impacted is small"; College Board reaches 7M+ students/yr; application season runs roughly through Jan. 1.
+ABC News (Leah Sarnoff, Elizabeth Schulze, Nov. 29, 2026 9:13 PM): https://abcnews.com/US/college-board-investigating-ai-cyberattack-exposed-user-data/story?id=138522837 - spokesperson: in touch with FBI; "markings of being facilitated by ARTEX or some other agentic AI attack framework"; portal still unavailable Sunday night.
+Washington Post (Nov. 28): https://www.washingtonpost.com/nation/2026/11/28/college-board-says-it-is-investigating-possible-ai-hack/ (search snippet only, paywalled)
+BleepingComputer (Nov. 28): https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/ - College Board told it AI tools found a flaw in the professional-account signup page; separate breach at a third-party vendor storing submitted aid info, believed linked, under investigation (search snippet; not used on card/tweet).
+
+DEADLINES (voter angle):
+- Wake Forest financial aid page (read via curl): CSS Profile Dec. 1, 2026 (ED I / EA) with note "As of November 28, the College Board has temporarily suspended CSS Profile services. Applicants will not be penalized for delays in completing CSS Profile or IDOC requirements resulting from this disruption." https://financialaid.wfu.edu/applying-for-aid/first-year/
+- The College Investor (Nov. 29): 8 colleges with Dec. 1-2 CSS deadlines (Emory, Northeastern, Northwestern, UNC, Rochester, UVA, Wake Forest, Yale) had posted no extension as of Nov. 29. https://thecollegeinvestor.com/93156/css-profile-down-college-board-hack/ (secondary; only Wake Forest re-checked directly).
+- No blanket College Board deadline extension found.
+
+NOT FOUND / NOT VERIFIED:
+- No AP (apnews.com) story found as of ~9 AM ET.
+- Number of affected users not disclosed.
+- "AI-assisted" is College Board's "preliminary assessment"; ARTEX link is a spokesperson's "markings of", not confirmed.

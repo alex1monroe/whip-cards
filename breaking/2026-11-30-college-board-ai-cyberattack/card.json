@@ -1,0 +1,29 @@
+{
+  "breaking": "BREAKING",
+  "kicker": "BREAKING · EDUCATION NEWS",
+  "date": "Nov. 30, 2026",
+  "headline": "Possible *AI* cyberattack|hits College Board",
+  "rows": [
+    {
+      "icon": "pause",
+      "label": "New accounts",
+      "status": "PAUSED"
+    },
+    {
+      "icon": "pause",
+      "label": "CSS Profile aid form",
+      "status": "PAUSED"
+    },
+    {
+      "icon": "shield",
+      "label": "Test scores",
+      "status": "NO EVIDENCE ACCESSED"
+    }
+  ],
+  "means_label": "What this means",
+  "means": "Some colleges' aid deadlines are Dec. 1.",
+  "other_side": "College Board: Law enforcement notified; login codes added.",
+  "source": "Source: College Board, Nov. 27–29, 2026; NPR; ABC News",
+  "footer_right": "Whip illustration",
+  "art": "none"
+}
