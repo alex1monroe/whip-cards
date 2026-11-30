@@ -1,0 +1,57 @@
+Verified Nov. 30, 2026, ~9:45 AM ET. Draft only: nothing posted, scheduled, or messaged.
+
+PRIMARY (CENTCOM official release, dated Nov. 29, 2026; page opened this turn):
+https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/
+
+Verified wording:
+- "U.S. Central Command (CENTCOM) forces struck an Iranian unmanned surface vessel attempting to lay sea mines in the Strait of Hormuz, Nov. 29."
+- "American forces observed Iran’s Islamic Revolutionary Guard Corps (IRGC) launch the sea drone, and a U.S. military aircraft launched a precision munition that destroyed the vessel before any sea mines were laid."
+- "In recent months, more than 4,000 commercial vessels have transited the strait under U.S. military protection, including tankers carrying two billion barrels of crude oil from Gulf partners to international markets."
+  (Whip Wire said "escorted"; use CENTCOM's "transited ... under U.S. military protection.")
+- "Primary transit routes through the Strait of Hormuz remain clear of sea mines."
+- August context (not used in the tweet): U.S. forces struck two Iranian launchers on Larak Island loaded with rockets carrying sea mines, a week after CENTCOM said it finished clearing international shipping routes of IRGC mines.
+
+DVIDS video (8 seconds, posted Nov. 29, 2026, 21:06; date taken 11.29.2026):
+https://www.dvidshub.net/video/1031238/us-forces-destroy-irgc-sea-drone-disrupt-mine-laying-attempt-strait-hormuz
+
+REUTERS confirmation (NTD reprint, bylined Reuters, published 11:58 PM EST Nov. 29, 2026). Opened this turn. No reuters.com URL found:
+https://www.ntd.com/us-strikes-iranian-drone-boat-it-says-was-attempting-to-lay-mines_1188119.html
+- Matches CENTCOM on the Sunday strike, precision munition, IRGC launch, mines not laid, and primary routes remaining clear.
+- Caveat, quote: "Reuters was not able to verify the exact location and the date when the video was filmed. No earlier version of the video was found posted online before November 29."
+- Because of that caveat, the card map does not mark a strike point.
+
+AP: no standalone apnews.com article found as of this draft. Arab News (updated Nov. 30, 2026, 06:14) ends "With AFP, AP & Reuters" but that is not a substitute for an opened AP story:
+https://www.arabnews.com/middle-east/us-says-it-destroyed-iranian-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz-3014544
+
+OTHER SIDE (Iranian Army fishing-boat claim; not confirmed as the same incident):
+- Tasnim, Nov. 29, 2026, 10:24: Iranian Army Public Relations said a U.S. drone struck a fishing boat owned by Mahmoud Alefteh, carrying three people, off Sirik County at 3:30 a.m. local time Sunday. Two were found and taken to Sirik Hospital; the owner's fate "remains unknown," with a search underway.
+  https://www.tasnimnews.ir/en/news/2026/11/29/3760631/us-drone-strike-hits-iranian-fishing-boat-off-sirik-coast
+- Mehr News, Nov. 29, 2026, 8:28 a.m., same Army account:
+  https://en.mehrnews.com/news/249758/US-drone-hits-a-fishing-boat-near-Iran-s-Sirik-Army
+- Arab News: CENTCOM's announcement "came hours after" the Iranian state-media report; "Tehran did not immediately provide evidence linking the incident to the US operation announced by CENTCOM."
+- Kurdistan24: the statements "did not establish whether they referred to the same incident."
+  https://www.kurdistan24.net/en/story/956608/us-forces-destroy-iranian-sea-drone-in-strait-of-hormuz-centcom-says
+- WION frames them as competing accounts of one event; that link is not independently established, so the post and card say "link unconfirmed."
+Timing note: 3:30 a.m. local Sunday in Iran (UTC+3:30) is 7:00 p.m. ET Saturday, Nov. 28. CENTCOM dates its strike Nov. 29. That is another reason not to treat them as the same incident.
+
+CORROBORATING (CENTCOM account, opened or reviewed this turn):
+- CBS News live updates, 9:30 p.m. ET Nov. 29: "CENTCOM says it sunk Iranian sea drone trying to lay mines" (uses "sunk"; CENTCOM says "destroyed").
+  https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/
+- ABC News live updates, item timed 10:06 p.m. EST Nov. 29; page last updated 7:12 a.m. EST Nov. 30. Image credit: "Us Central Command/via Reuters."
+  https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913
+- Fox News, published 2:50 a.m. ET Nov. 30 (ignore Fox typo "before any vessels were laid"):
+  https://www.foxnews.com/world/us-forces-destroy-iranian-sea-drone-attempting-lay-mines-strait-hormuz-military-says
+- Stars and Stripes, Alison Bath, published about 10 hours before this draft:
+  https://www.stripes.com/theaters/middle_east/2026-11-29/us-destroys-iranian-drone-laying-mines-hormuz-23617665.html
+- CNN's Rezaei interview article (already used on this morning's Iran post) also notes: "On Sunday, US forces struck an unmanned Iranian vessel laying mines in the Strait of Hormuz, CENTCOM said."
+
+AGE / COVERAGE: The strike is dated Nov. 29. CENTCOM's public release and Sunday-night coverage (CBS 9:30 p.m. ET, ABC 10:06 p.m. ET, Reuters via NTD 11:58 p.m. ET) are about 10–12 hours old as of this Monday morning draft. Already widely covered. Still drafted, as a standalone Monday UPDATE, not as exclusive breaking news.
+
+NOT USED / NOT VERIFIED:
+- No EIA or AAA price move verified as a reaction to this specific strike, so no gas/oil number in the post or card.
+- No lawmaker statement found on this strike. The Nov. 19 Senate war-powers vote is 11 days old and is not a response to this incident, so it is not used as a hook.
+- Anadolu Agency dated the strike "Saturday" and said "Saturday's strike came a week after" the mine-clearing. CENTCOM dates this strike Nov. 29 (Sunday). The "week after" line in the CENTCOM release refers to the August Larak Island strike, not this one. Do not repeat AA's framing.
+  https://www.aa.com.tr/en/middle-east/us-military-says-it-destroyed-iranian-drone-boat-trying-to-lay-mines-in-strait-of-hormuz/4142442
+- The 4,000-vessel and two-billion-barrel figures are verified in the CENTCOM release but were left out of the tweet (one-number cap) and off the card so the map stays the single diagram.
+
+FORMAT: Standalone Buffer image post recommended, not a reply to https://x.com/whipcampaigns/status/2127387278502756630. That 8 a.m. Rezaei post is about data-center threats and Trump on Israeli strikes; a Netanyahu/Eisenkot UPDATE reply is already pending on that thread. This is a separate Hormuz mine-laying incident. A Buffer standalone also lets Edna post without waiting on a per-reply "post."
