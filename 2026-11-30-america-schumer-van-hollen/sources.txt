@@ -1,0 +1,27 @@
+Verified Nov. 30, 2026. Draft only: nothing posted, scheduled, or messaged.
+
+GUARDIAN (David Smith, published Mon 30 Nov 2026 07.00 EST, last modified 09.37 EST). Opened this turn:
+https://www.theguardian.com/us-news/2026/nov/30/chuck-schumer-democrats-chris-van-hollen
+Verified wording:
+- "Democrats ... face a test of party discipline when they hold their first contested Senate leadership race since 1994."
+- Schumer "is up against the Maryland senator Chris Van Hollen."
+- The vote is "on Tuesday" and, if Schumer prevails, it would be "in the closed-door, secret-ballot vote."
+
+CBS NEWS (Kaia Hubbard, updated Nov. 29, 2026 / 2:13 PM EST). Opened this turn:
+https://www.cbsnews.com/news/chris-van-hollen-chuck-schumer-senate-leadership-challenge/
+Verified wording:
+- "Senate Democrats will weigh in on Tuesday."
+- "So far, Van Hollen has picked up public support from six of his colleagues — Sens. Bernie Sanders of Vermont, Elissa Slotkin of Michigan and Jeff Merkley of Oregon, along with incoming Sens. Abdul El Sayed of Michigan, Peggy Flanagan of Minnesota and Troy Jackson of Maine."
+- "Meanwhile, Schumer has the public backing of 16 Democrats, and has repeatedly said he has the votes necessary to remain leader."
+- "But Van Hollen has insisted that he has additional support behind the scenes as well, saying Sunday that he believes he has at least 15 votes."
+
+TWEET NUANCE (not a factual mismatch; Approver-cleared wording):
+- The tweet says "Van Hollen says he has at least 15 votes." CBS's wording is that he "believes he has at least 15 votes" / "saying Sunday that he believes he has at least 15 votes."
+
+WASHINGTON POST:
+- Required on the card source line by the Approver: "Source: The Guardian; CBS News; The Washington Post, Nov. 29–30, 2026."
+- The Approver reported the WaPo Nov. 30 headline/dek as paywalled ("pushing a populist agenda... tough odds") and could not open the body. This draft did not independently verify the WaPo body. No odds or favorite language is used on the card or in the tweet.
+
+NOT USED:
+- Guardian/NBC popularity figures, progressive-group endorsements, and any favorite/odds language.
+- The CBS "first 100 days" / "next 631 days" quote (saved for a reply or post-vote update, per Approver).

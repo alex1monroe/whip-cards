@@ -1,0 +1,22 @@
+{
+  "layout": "gap",
+  "output": "card",
+  "kicker": "NEW \u00b7 Congress",
+  "date": "Nov. 30, 2026",
+  "headline": "Senate Democrats pick their *leader*|tomorrow",
+  "gap": {
+    "from": {"date": "", "text": ""},
+    "big": "*1 DAY*",
+    "big_sub": "SECRET BALLOT \u2014 TUESDAY",
+    "to": {"date": "", "text": ""},
+    "big_size": {"tall": 320, "wide": 260}
+  },
+  "plates": [
+    {"name": "Chuck Schumer", "role": "Incumbent"},
+    {"name": "Chris Van Hollen", "role": "Challenger"}
+  ],
+  "other_side": "Public backers: 16 Schumer, 6 Van Hollen (CBS).",
+  "source": "Source: The Guardian; CBS News; The Washington Post, Nov. 29\u201330, 2026.",
+  "footer_right": "Whip illustration",
+  "art": "none"
+}
