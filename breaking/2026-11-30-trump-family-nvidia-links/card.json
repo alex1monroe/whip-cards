@@ -1,0 +1,28 @@
+{
+  "breaking": "UPDATE",
+  "kicker": "UPDATE · GOVERNMENT CORRUPTION & ETHICS",
+  "date": "Nov. 30, 2026",
+  "headline": "NYT: Nearly a dozen Trump family financial links to *Nvidia*",
+  "links": [
+    {
+      "who": "Eric Trump",
+      "role": "Strategy chief",
+      "co": "American Bitcoin",
+      "co_sub": "Parent Hut 8 has Nvidia Texas deal",
+      "edge": ""
+    },
+    {
+      "who": "Don Jr.",
+      "role": "Partner",
+      "co": "1789 Capital",
+      "co_sub": "Invests alongside Nvidia in start-ups",
+      "edge": ""
+    }
+  ],
+  "means_label": "What this means",
+  "means": "Huang testifies to Senate Banking Dec. 3.",
+  "other_side": "1789 Capital: Overlap with Nvidia “is expected.”",
+  "source": "Source: The New York Times (financial filings review), Nov. 30, 2026",
+  "footer_right": "Whip illustration",
+  "art": "none"
+}

@@ -1,0 +1,29 @@
+Verified Nov. 30, 2026 ~7:55 AM ET. Draft only: nothing posted, scheduled or messaged.
+
+PRIMARY: The New York Times, Eric Lipton (Ana Swanson contributed), "Trump Family's Ties to Nvidia Draw Questions and Criticism"
+https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html
+(URL confirmed via NYT Politics RSS: dc:creator Eric Lipton, pubDate Mon 30 Nov 2026 10:04 UTC = 5:04 AM ET. nytimes.com returns 403 to curl; full text read via mirror https://dnyuz.com/2026/11/30/trump-familys-ties-to-nvidia-draw-questions-and-criticism/)
+- "The link between Nvidia and this Trump-affiliated company is just one of nearly a dozen such instances, a review of financial filings by The New York Times shows."
+- Hut 8 (Miami crypto/data center co.) "will benefit from a deal with Nvidia to build a sprawling new computer complex in Texas"; "controls a related venture called American Bitcoin, where Eric Trump and Donald Trump Jr. ... are investors"; Hut 8 is "the majority owner of American Bitcoin."
+- "Eric Trump serves as American Bitcoin's chief strategy officer."
+- Hut 8 plans 525-acre data center near Corpus Christi, Texas, using Nvidia systems (FT reported Nvidia will lease much of the computing power).
+- 1789 Capital (Donald Trump Jr. is a partner) has stakes in Skild AI, Reflection AI, Crusoe, Ayar Labs and SpaceX, all Nvidia-backed; "Nvidia and 1789 frequently joining in the same rounds."
+- Trump "personally reassured Nvidia's board that the executive was not considered a national security threat."
+- Trump "directly holds millions of dollars in Nvidia stock" (not used on card: prior UPDATE covered his holdings).
+
+OTHER SIDE (all in the NYT article):
+- NYT: representatives for the White House; Eric Trump and Donald Trump Jr.; 1789 Capital; and Nvidia "all dismissed any suggestion that anything untoward was playing out."
+- Alexa Henning, 1789 spokeswoman: "Nvidia is involved in every part of the A.I. industry, thus overlap among these investments is expected and reflects how connected these sectors are ... To impute anything from this simple economic reality would be inaccurate and irresponsible." Don Jr. not on 1789's investment committee (Henning).
+- Davis Ingle, White House spokesman: "Neither President Trump nor any member of his family has any ability to direct, influence or provide input regarding how the portfolio is invested or when investments are bought or sold ... All investment decisions are made entirely by independent managers."
+- John Rizzo, Nvidia spokesman: goal is "to help accelerate the build-out of next-generation A.I. infrastructure globally."
+- No separate Trump Organization statement in the article (Trump sons' representatives included in the group dismissal).
+
+DEMOCRAT CRITICISM (in the article; not used on card or tweet per no-blame rule):
+- Sen. Richard Blumenthal (D-Conn.): "President Trump and his sons' web of financial entanglements with Nvidia shows again his willingness to shortchange the public trust for his family's wealth ..."; ties raise "serious conflicts of interest and legal issues."
+- Rep. Jamie Raskin (D-Md.): "...the Nvidia scandal teaches us that we didn't even know the half of it."
+
+X: Peter Baker (@peterbakernyt), Nov. 30, 2026 7:39 AM ET, https://x.com/peterbakernyt/status/2127382116858040459 (read via X API): "Trump and his family have nearly a dozen financial links to Nvidia, according to public filings, ... @EricLiptonNYT"
+
+HEARING: Huang testifies Senate Banking Thu Dec. 3 (per ../2026-11-29-trump-huang-babe-ruth/NOTES.md, 10 AM ET; not re-verified this run).
+
+NOT VERIFIED / NOT USED: the full list of "nearly a dozen" links is not itemized in the article; card shows only the two verified son links.
