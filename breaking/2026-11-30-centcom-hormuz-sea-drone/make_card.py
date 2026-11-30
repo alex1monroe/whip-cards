@@ -68,7 +68,13 @@ def hormuz_svg():
 
 def means(d):
     lab = L.esc(d["means_label"]).replace(" ", "<br>", 1)
-    return f'<div class="means"><div class="mlab">{lab}</div><div class="mtxt">{L.esc(d["means"])}</div></div>'
+    body = L.esc(d["means"])
+    # Break after "laid." only (not after "Nov.") so the mines clause stays on one line.
+    needle = "laid. "
+    if needle in d["means"]:
+        a, _, b = d["means"].partition(needle)
+        body = f"{L.esc(a)}laid.<br>{L.esc(b)}"
+    return f'<div class="means"><div class="mlab">{lab}</div><div class="mtxt">{body}</div></div>'
 
 
 def other(d):
@@ -106,7 +112,7 @@ def extra(fmt):
 .map{{width:{map_w};height:auto;display:block;margin:{map_m}}}
 .means{{display:flex;align-items:flex-start;gap:28px;border-top:4px solid {YEL};padding-top:16px;{means_pos}}}
 .mlab{{font-family:'Anton',sans-serif;font-size:{40 if tall else 34}px;line-height:.95;color:{YEL};text-transform:uppercase;flex:0 0 auto;padding-top:4px}}
-.mtxt{{font-family:'Inter',sans-serif;font-weight:700;font-size:{42 if tall else 36}px;line-height:1.15;color:{PAPER}}}
+.mtxt{{font-family:'Inter',sans-serif;font-weight:700;font-size:{38 if tall else 36}px;line-height:1.15;color:{PAPER}}}
 .other{{{other_pos}}}
 """
 
