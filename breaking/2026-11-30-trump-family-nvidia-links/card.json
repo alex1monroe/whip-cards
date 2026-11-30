@@ -1,6 +1,6 @@
 {
   "breaking": "UPDATE",
-  "kicker": "UPDATE · GOVERNMENT CORRUPTION & ETHICS",
+  "kicker": "UPDATE \u00b7 GOVERNMENT CORRUPTION & ETHICS",
   "date": "Nov. 30, 2026",
   "headline": "NYT: Nearly a dozen Trump family financial links to *Nvidia*",
   "links": [
@@ -15,13 +15,13 @@
       "who": "Don Jr.",
       "role": "Partner",
       "co": "1789 Capital",
-      "co_sub": "Invests alongside Nvidia in start-ups",
+      "co_sub": "Invests in many of the same A.I. companies as Nvidia",
       "edge": ""
     }
   ],
   "means_label": "What this means",
-  "means": "Huang testifies to Senate Banking Dec. 3.",
-  "other_side": "1789 Capital: Overlap with Nvidia “is expected.”",
+  "means": "Huang testifies Dec. 3.",
+  "other_side": "1789 Capital: overlap 'is expected'; Don Jr. isn't on its investment committee.",
   "source": "Source: The New York Times (financial filings review), Nov. 30, 2026",
   "footer_right": "Whip illustration",
   "art": "none"

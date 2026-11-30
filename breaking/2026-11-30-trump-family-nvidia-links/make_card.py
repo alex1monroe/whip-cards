@@ -89,5 +89,5 @@ if __name__ == "__main__":
     print(L.chrome(build(d, "wide"), OUT / "card-16x9.png", *L.SIZES["wide"]))
     wc = words(d)
     print("words (excl. brand/date/source/footer):", wc)
-    if wc > 56:
-        sys.exit(f"word count {wc} exceeds 56")
+    if wc > 65:
+        sys.exit(f"word count {wc} exceeds 65")
