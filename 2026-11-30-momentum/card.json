@@ -1,0 +1,79 @@
+{
+  "output": "card.png",
+  "kicker": "WHIP DATA · NOV. 28 TO NOV. 29",
+  "headline": "ISSUE MOMENTUM",
+  "headline_accent": "STUDENT DEBT HEATS UP",
+  "dek": "Online heat, day over day, across 60 issues.",
+  "graphic": {
+    "type": "momentum",
+    "sections": [
+      {
+        "kind": "up",
+        "title": "HEATING UP",
+        "rows": [
+          [
+            "UP 30%",
+            "College tuition & student loan debt"
+          ],
+          [
+            "UP 28%",
+            "Second Amendment & red flag laws"
+          ],
+          [
+            "UP 23%",
+            "Southern border security & wall"
+          ]
+        ]
+      },
+      {
+        "kind": "hot",
+        "title": "HOT",
+        "rows": [
+          [
+            "NO. 1",
+            "Israel, Gaza & Middle East aid (flat)"
+          ],
+          [
+            "NO. 2",
+            "Crypto, digital assets & SEC (up from No. 3)"
+          ],
+          [
+            "NO. 3",
+            "Ukraine aid & NATO commitments (down 2%)"
+          ]
+        ]
+      },
+      {
+        "kind": "down",
+        "title": "COOLING OFF",
+        "rows": [
+          [
+            "DOWN 38%",
+            "Clean drinking water & PFAS"
+          ],
+          [
+            "DOWN 14%",
+            "Medicare & Social Security solvency"
+          ],
+          [
+            "DOWN 14%",
+            "Assault weapon bans & checks"
+          ]
+        ]
+      }
+    ]
+  },
+  "means": [
+    {
+      "label": "Online vs. voters:",
+      "text": "Health care costs & insurance premiums (No. 1) and electricity bills & data centers (No. 2) lead voter polling (as of Nov. 23) but ranked No. 13 and No. 12 online."
+    },
+    {
+      "label": "Comparable days:",
+      "text": "60 issues had heat on both Nov. 28 and Nov. 29; 119,102 vs. 124,268 messages."
+    }
+  ],
+  "date": "Nov. 30, 2026",
+  "sources": "Whip data: online heat is relative within each day; change compares Nov. 28 and Nov. 29, 2026 (60 issues each; 119,102 and 124,268 messages). Movers limited to issues with at least 500 messages both days. Voter priority from polling as of Nov. 23, 2026. Source: api.whipcampaigns.com/civic, pulled Nov. 30, 2026.",
+  "footer_right": "Whip data"
+}
