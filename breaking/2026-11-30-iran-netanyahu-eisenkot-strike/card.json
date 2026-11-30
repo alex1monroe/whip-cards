@@ -1,0 +1,17 @@
+{
+  "breaking": "UPDATE",
+  "kicker": "UPDATE · NATIONAL SECURITY NEWS",
+  "date": "Nov. 30, 2026",
+  "headline": "Sources: Netanyahu sought rival’s|backing for *Iran strike*",
+  "stances": [
+    {"who": "Netanyahu", "what": "Strike *this week*", "hot": true},
+    {"who": "Eisenkot", "what": "No urgency.|Not without U.S."},
+    {"who": "Trump", "what": "Wait for new government"}
+  ],
+  "means_label": "What this means",
+  "means": "Officials: no U.S. strike order yet.",
+  "other_side": "Netanyahu’s office: “Completely false.”",
+  "source": "Source: CNN, citing two sources, Nov. 30, 2026; Axios, Nov. 30, 2026",
+  "footer_right": "Whip illustration",
+  "art": "none"
+}
