@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Lean v5 BREAKING card: College Board possible AI-assisted cyberattack (security update Nov. 27, updated Nov. 29, 2026).
+"""Lean v5 NEW card: College Board possible AI-assisted cyberattack (security update Nov. 27, updated Nov. 29, 2026).
 Hero: status board (what was hit vs. what wasn't), only College Board-verified items: new account creation disabled,
 CSS Profile temporarily unavailable, "no evidence of improper access to our repository of test scores and content".
 Adapted from ../2026-11-30-iran-rezaei-data-centers/make_card.py (What-this-means strip) on
-/home/box/whip/templates/make_card_lean_v5.py. Two-tone chip, no dot (BREAKING yellow / EDUCATION NEWS white).
+/home/box/whip/templates/make_card_lean_v5.py. Two-tone chip, no dot (NEW yellow / EDUCATION NEWS white).
 Wordless SVG icons (pause bars, shield check) = Whip illustration. Renders card.png (2440x3092) + card-16x9.png (3840x2160).
 Does not post or schedule anything."""
 import importlib.util, json, sys

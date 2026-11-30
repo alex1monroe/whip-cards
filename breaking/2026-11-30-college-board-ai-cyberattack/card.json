@@ -1,6 +1,6 @@
 {
-  "breaking": "BREAKING",
-  "kicker": "BREAKING · EDUCATION NEWS",
+  "breaking": "NEW",
+  "kicker": "NEW \u00b7 EDUCATION NEWS",
   "date": "Nov. 30, 2026",
   "headline": "Possible *AI* cyberattack|hits College Board",
   "rows": [
@@ -21,9 +21,9 @@
     }
   ],
   "means_label": "What this means",
-  "means": "Some colleges' aid deadlines are Dec. 1.",
+  "means": "College Board is urging colleges to give applicants flexibility.",
   "other_side": "College Board: Law enforcement notified; login codes added.",
-  "source": "Source: College Board, Nov. 27–29, 2026; NPR; ABC News",
+  "source": "Source: College Board, Nov. 27\u201329, 2026; CBS News; Axios",
   "footer_right": "Whip illustration",
   "art": "none"
 }

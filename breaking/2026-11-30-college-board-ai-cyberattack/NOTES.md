@@ -1,5 +1,5 @@
-Draft only (not posted, scheduled or messaged). BREAKING card, College Board possible AI-assisted cyberattack.
-Layout: lean v5 status-board hero (make_card.py, adapted from 2026-11-30-iran-rezaei-data-centers). Chip BREAKING (yellow) / EDUCATION NEWS (white), no dot.
-No past "Education" chip existed; nearest prior cyber chip was "CYBER · NATIONAL SECURITY NEWS". Alternative: "BREAKING · TECH & AI NEWS".
-Sizes: card.png 2440x3092, card-16x9.png 3840x2160. 40 words (excl. brand/date/source/footer).
-Test-score row says "NO EVIDENCE ACCESSED" (College Board wording: "no evidence of improper access"), not "not accessed".
+Approver-cleared NEW card (Nov 30): College Board possible AI-assisted cyberattack.
+Edits applied: chip NEW / EDUCATION NEWS (two-tone, no dot); source "Source: College Board, Nov. 27–29, 2026; CBS News; Axios"; What-this-means "College Board is urging colleges to give applicants flexibility."
+Status rows unchanged: New accounts PAUSED, CSS Profile aid form PAUSED, Test scores NO EVIDENCE ACCESSED. Other side: "College Board: Law enforcement notified; login codes added." Footer: Whip illustration.
+Card: make_card.py (lean v5 status-board hero). Sizes: card.png 2440x3092, card-16x9.png 3840x2160. 42 words (excl. brand/date/source/footer).
+Post text uses Approver wording (NEW, not BREAKING). Thread not scheduled. Sources: sources.txt.

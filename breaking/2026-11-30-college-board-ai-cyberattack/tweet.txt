@@ -1,5 +1,5 @@
-BREAKING: College Board says actors likely using "sophisticated AI tools" accessed basic info on some accounts and reset some passwords.
+NEW: College Board's early read: "sophisticated AI tools" were used to reach basic info on some accounts and reset some passwords.
 
-New accounts and its CSS Profile aid form are paused. It reports no evidence test scores were accessed.
+New accounts and its CSS Profile aid form are paused. No evidence test scores were accessed, it says.
 
-Will colleges adjust aid deadlines?
+Will colleges extend aid deadlines?
