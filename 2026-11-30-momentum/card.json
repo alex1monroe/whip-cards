@@ -70,10 +70,10 @@
     },
     {
       "label": "Comparable days:",
-      "text": "60 issues had heat on both Nov. 28 and Nov. 29; 119,102 vs. 124,268 messages."
+      "text": "60 issues had heat on both Nov. 28 and Nov. 29; 119,207 vs. 124,257 messages."
     }
   ],
   "date": "Nov. 30, 2026",
-  "sources": "Whip data: online heat is relative within each day; change compares Nov. 28 and Nov. 29, 2026 (60 issues each; 119,102 and 124,268 messages). Movers limited to issues with at least 500 messages both days. Voter priority from polling as of Nov. 23, 2026. Source: api.whipcampaigns.com/civic, pulled Nov. 30, 2026.",
+  "sources": "Whip data: online heat is relative within each day; change compares Nov. 28 and Nov. 29, 2026 (60 issues each; 119,207 and 124,257 messages). Movers limited to issues with at least 500 messages both days. Voter priority from polling as of Nov. 23, 2026. Source: api.whipcampaigns.com/civic, pulled Nov. 30, 2026.",
   "footer_right": "Whip data"
 }
