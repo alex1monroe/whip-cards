@@ -1,4 +1,4 @@
-Card: daily three-circle, Dec 1, 2026. Thread: Washington and Nvidia's China chips (congressional and White House scrutiny of whether Nvidia AI chips reached China). Draft only; not posted, scheduled, texted or messaged.
+Card: daily three-circle, Dec 1, 2026. Thread: Washington and Nvidia's China chips (congressional and White House scrutiny of whether Nvidia AI chips reached China). Approver cleared with two required edits (item 01 hedge; approved-source footer). Post text is the 270-character cleared caption. Scheduled for 7:00 PM ET Dec. 1 on Buffer after this card is committed.
 Repo: /workspace/whip-cards/2026-12-01-daily-venn (github alex1monroe/whip-cards). Generator: make_card.py (v4base from threads/2026-11-14-faa, 1200x675 @2x).
 Circles: Huang's closed-door interview / Lutnick won't testify / Trump: "very truthful". Center: NVIDIA CHIPS & CHINA.
 Overlaps: Huang x Lutnick "Megaspeed chip sales"; Huang x Trump "Huang's opening statement"; Lutnick x Trump "Chip exports to China".
@@ -13,4 +13,4 @@ Sources
 - Overlap chip exports to China: AFP (Trump played down calls for tougher Blackwell export controls; "he'd like to be able to sell to China") + CNBC (Lutnick hearing on Commerce's role in export controls of chips to China).
 Excluded: Iran war funding amendment + Hormuz gas (only two solid Iran items for a U.S. thread), Stop Insider Trading Act (vote pulled; market-adjacent), Semafor Nvidia equity-stake report (single outlet), NYT Nvidia warning-signs investigation (single originating outlet), Magaziner clip, BAAJA, FAA ground stop, Anthropic/market stories.
 Concern: Lutnick item rests on Kennedy's on-record account (5+ outlets); Commerce had not commented as of ~5:45 PM ET. Same broad Nvidia thread as the Nov 29 card, with all-new Dec 1 stories.
-Visually checked 2400x1350 PNG: no overflow or collisions.
+Item 01 second sentence (required): “His statement says he believes Nvidia complied with export-control laws.” Footer (required): “Dec. 1, 2026. Sources: Huang: Reuters, The Hill, AP · Lutnick: The Hill · Trump: Reuters · Overlaps: Megaspeed: The Hill; opening statement: Reuters; chip exports: The Hill, Reuters”. Visually checked 2400x1350 PNG after the edits: no overflow or clipping; footer is legible (wraps to a second line, 36px bottom margin).

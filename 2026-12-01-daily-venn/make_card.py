@@ -16,7 +16,7 @@ html = wrap(svg + """
 <div class="tag"><span class="dot"></span>TODAY IN THREE STORIES</div>
 <div class="left">
   <div class="h1">WASHINGTON AND<br><span class="y">NVIDIA&rsquo;S CHINA CHIPS.</span></div>
-  <div class="it"><div class="n r">01</div><div><b>Huang&rsquo;s closed-door interview</b><br>Nvidia&rsquo;s CEO met House Foreign Affairs and China committee leaders. His statement says Nvidia complied with export-control laws.</div></div>
+  <div class="it"><div class="n r">01</div><div><b>Huang&rsquo;s closed-door interview</b><br>Nvidia&rsquo;s CEO met House Foreign Affairs and China committee leaders. His statement says he believes Nvidia complied with export-control laws.</div></div>
   <div class="it"><div class="n y">02</div><div><b>Lutnick won&rsquo;t testify</b><br>Sen. John Kennedy says the Commerce secretary won&rsquo;t appear at the Dec. 10 Senate Banking hearing. Kennedy would vote to subpoena him.</div></div>
   <div class="it"><div class="n bl">03</div><div><b>Trump: &ldquo;very truthful&rdquo;</b><br>President Trump said Huang&rsquo;s statement &ldquo;sounded to me to be a very truthful statement.&rdquo;</div></div>
 </div>
@@ -27,7 +27,7 @@ html = wrap(svg + """
 <div class="lab ov" style="left:710px;top:372px">HUANG&rsquo;S<br>OPENING<br>STATEMENT</div>
 <div class="lab ov" style="left:870px;top:372px">CHIP<br>EXPORTS<br>TO CHINA</div>
 <div class="lab ctr" style="left:790px;top:312px">NVIDIA CHIPS<br>&amp; CHINA</div>
-<div class="footer"><span>Dec. 1, 2026. Sources: Huang: CBS News, CNBC, NBC News &middot; Lutnick: CNBC, NBC News, The Hill, Bloomberg Law &middot; Trump: Reuters, AFP, CNBC &middot; Overlaps: Megaspeed: CBS News, NBC News; opening statement: Reuters, AFP; chip exports: AFP, CNBC</span></div>
+<div class="footer"><span>Dec. 1, 2026. Sources: Huang: Reuters, The Hill, AP &middot; Lutnick: The Hill &middot; Trump: Reuters &middot; Overlaps: Megaspeed: The Hill; opening statement: Reuters; chip exports: The Hill, Reuters</span></div>
 """, """
 body{background:radial-gradient(ellipse at 66% 50%,#1c1220 0%,#100c12 45%,#09090b 80%)}
 .venn{position:absolute;left:0;top:0;z-index:2}
