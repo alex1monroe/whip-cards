@@ -56,6 +56,6 @@
     }
   ],
   "date": "Dec. 1, 2026",
-  "sources": "Whip data. Online heat for Nov. 30, 2026, ranked within the day (60 issues scored; 167,475 messages vs. 124,217 on Nov. 29). Heat is relative within the day; Nov. 29 had lighter volume. Voter priority from polling as of Nov. 23, 2026 (61 issues). Source: api.whipcampaigns.com/civic, pulled Dec. 1, 2026.",
+  "sources": "Whip data. Online heat for Nov. 30, 2026, ranked within the day (60 issues scored). Heat is relative within the day; Nov. 29 had lighter volume. Voter priority from polling as of Nov. 23, 2026 (61 issues). Source: api.whipcampaigns.com/civic, pulled Dec. 1, 2026.",
   "footer_right": "Whip data"
 }
