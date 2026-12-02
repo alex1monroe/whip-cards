@@ -70,10 +70,10 @@
     },
     {
       "label": "Comparable days:",
-      "text": "60 issues had heat on both Nov. 30 and Dec. 1, with similar total volume."
+      "text": "59 issues had heat on both Nov. 30 and Dec. 1, with similar total volume."
     }
   ],
   "date": "Dec. 2, 2026",
-  "sources": "Whip data: online heat is relative within each day; change compares Nov. 30 and Dec. 1, 2026 (60 issues each, similar volume). Movers limited to issues with at least 500 messages both days. Voter priority from polling as of Nov. 23, 2026. Source: api.whipcampaigns.com/civic, pulled Dec. 2, 2026.",
+  "sources": "Whip data: online heat is relative within each day; change compares Nov. 30 and Dec. 1, 2026 (59 issues with heat both days, similar volume). Movers limited to issues with at least 500 messages both days. Voter priority from polling as of Nov. 23, 2026. Source: api.whipcampaigns.com/civic, pulled Dec. 2, 2026.",
   "footer_right": "Whip data"
 }
