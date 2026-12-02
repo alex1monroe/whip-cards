@@ -1,4 +1,4 @@
-Card: daily three-circle, Dec 2, 2026. Thread: Iran and the price of oil. Status: Approver asked to drop CNBC from the footer; card re-rendered. Not posted. Commit 49bbf22 (full 49bbf223015e99b705ba31eb3e4d6b73521b7e5f). Link: https://raw.githubusercontent.com/alex1monroe/whip-cards/49bbf223015e99b705ba31eb3e4d6b73521b7e5f/2026-12-02-daily-venn/card.png (HTTP 200).
+Card: daily three-circle, Dec 2, 2026. Thread: Iran and the price of oil. Status: Approver asked to drop CNBC from the footer; card re-rendered. Not posted. Commit 639fafd (full 639fafd233b2c3e35a587d3ed8cb1d78a9d5624a). Link: https://raw.githubusercontent.com/alex1monroe/whip-cards/639fafd233b2c3e35a587d3ed8cb1d78a9d5624a/2026-12-02-daily-venn/card.png (HTTP 200).
 Circles: Tankers hit in Hormuz / Oil prices climb / Treasury's Iran sanctions. Center: IRAN & OIL.
 Overlaps: Tankers x Oil "Attacks lift oil"; Tankers x Treasury "Oil tankers"; Oil x Treasury "Iran's oil trade".
 Sources:
