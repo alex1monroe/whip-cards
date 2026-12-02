@@ -27,7 +27,7 @@ html = wrap(svg + """
 <div class="lab ov" style="left:710px;top:372px">OIL<br>TANKERS</div>
 <div class="lab ov" style="left:870px;top:372px">IRAN&rsquo;S<br>OIL<br>TRADE</div>
 <div class="lab ctr" style="left:790px;top:312px">IRAN<br>&amp; OIL</div>
-<div class="footer"><span>Dec. 2, 2026. Sources: Tankers: Reuters, UKMTO &middot; Oil prices: Reuters, CNBC &middot; Sanctions: U.S. Treasury &middot; Overlaps: attacks lift oil: Reuters, CNBC; oil tankers: Reuters, U.S. Treasury; Iran&rsquo;s oil trade: U.S. Treasury</span></div>
+<div class="footer"><span>Dec. 2, 2026. Sources: Tankers: Reuters, UKMTO &middot; Oil prices: Reuters &middot; Sanctions: U.S. Treasury &middot; Overlaps: attacks lift oil: Reuters; oil tankers: Reuters, U.S. Treasury; Iran&rsquo;s oil trade: U.S. Treasury</span></div>
 """, """
 body{background:radial-gradient(ellipse at 66% 50%,#1c1220 0%,#100c12 45%,#09090b 80%)}
 .venn{position:absolute;left:0;top:0;z-index:2}
