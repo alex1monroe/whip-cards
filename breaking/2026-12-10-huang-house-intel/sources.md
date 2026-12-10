@@ -1,0 +1,12 @@
+# Huang / House Intel — Dec 10, 2026 (sources)
+- Huang Dec 10 statement, full text: Business Insider (Geoff Weiss, 2026-12-10 18:45Z = 1:45 PM ET) https://www.businessinsider.com/jensen-huang-tells-congress-how-nvidia-will-track-ai-chips-2026-12
+  - "Recent reporting appears to confirm that, regrettably, NVIDIA chips have been diverted to China."
+  - "Starting immediately, and in coordination with the U.S. government, we plan to offer Vera Rubin to regional cloud providers only under this framework."
+  - "My affair with Alice Huang was a serious personal mistake. ... I should have been more careful. I'm sorry."
+- Semafor 1:45 PM ET https://www.semafor.com/article/12/10/2026/huang-vows-to-limit-nvidia-chip-sales-pledges-loyalty-to-us-government
+- NBC live blog 2:00 PM ET https://www.nbcnews.com/politics/trump-administration/live-blog/trump-fbi-jensen-huang-congress-government-shutdown-live-updates-rcna613843
+- Bloomberg Govt full statement 6:45 PM UTC https://news.bgov.com/bloomberg-government-news/read-nvidia-ceo-jensen-huangs-message-to-intelligence-committee
+- Dec 1 statement (CNBC): "Megaspeed did not divert chips to China, to the best of my knowledge" https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html
+- Trump Dec 10: "There are always limits, certainly" — The Independent 1:20 PM ET https://www.the-independent.com/news/world/americas/us-politics/trump-jensen-huang-hearing-house-intelligence-b3100639.html
+- NVDA: CNBC 1:45 PM ET, low $124.50, -5%+, ~-24% since Nov 23 reinstatement https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html
+- Dow (text only): AP -1,418 pts / -2.8% as of 1:57 PM ET https://www.barchart.com/story/news/9217552/ (AP mirror)
