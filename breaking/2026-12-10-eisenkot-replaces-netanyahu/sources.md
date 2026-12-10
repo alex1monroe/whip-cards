@@ -1,0 +1,11 @@
+# Eisenkot replaces Netanyahu — Dec 10, 2026 (sources; drafted 3:50 PM ET, not posted)
+- AP (X post 3:32 PM ET, https://x.com/AP/status/2131124896524541987): "Gadi Eisenkot's victory sends Benjamin Netanyahu into the opposition and disbands the most nationalist and religious government in Israeli history."
+- AP article: https://apnews.com/article/israel-eisenkot-government-knesset-vote-netanyahu-8058feabbbbea403437d9d1872545ffa — "Lawmakers in the Knesset ... voted in favor of Eisenkot's government 58 to 50. He won with the support of Arab members who were outside his coalition and ultra-Orthodox Jewish lawmakers who had previously backed Netanyahu."
+- AP live: https://apnews.com/article/israel-eisenkot-government-knesset-vote-netanyahu-3660bfb5a382129737304048e7d66a1b
+- Ynet: https://www.ynetnews.com/article/9se7xsqfv — 58 for, 50 against, 11 Joint List abstained, Nir Barkat (Likud) absent. (CBS says 12 abstained; card uses "12 abstained or absent" = 120-58-50.)
+- Guardian 3:28 PM ET: https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu — sworn in; pledged to heal "national rupture and division".
+- WaPo: https://www.washingtonpost.com/world/2026/12/10/israeli-parliament-expected-elevate-eisenkot-demote-netanyahu/ — 58 of 120; not a 61 majority; Arab lawmakers voted for or abstained.
+- Trump Dec 1 (AP): https://apnews.com/article/trump-israel-eisenkot-iran-858cc414150f2b9197cdc28c7e804a08 — "we're all on the same wavelength"
+- Context: Whip momentum Dec 8-9: Israel, Gaza & Middle East aid = No. 1 hot issue online.
+- Prior coverage: ../2026-11-30-iran-netanyahu-eisenkot-strike
+- NOT pushed to alex1monroe/whip-cards (public push held for explicit approval).
