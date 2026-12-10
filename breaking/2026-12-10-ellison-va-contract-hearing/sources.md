@@ -1,0 +1,11 @@
+# Ellison at House Veterans' Affairs hearing — Dec 10, 2026 (drafted ~4:50 PM ET, not posted)
+Slug: government-corruption-ethics
+- Hearing video, Takano/Ellison exchange (Acyn clip, 3:09 PM ET, ~2.4K likes): https://x.com/Acyn/status/2131119199477276849 — Takano: "The WSJ reports that you gave $45 million to a group backing Trump's campaign. Is that true?" Ellison: "Yes." Takano: "...raised the limit on your contract with VA from $10 billion to $27 billion..." "It looks like corruption."
+- Dexter/Ellison exchange on Oracle's $10M to the June 14, 2025 parade (Acyn, 4:32 PM ET): https://x.com/Acyn/status/2131139967867036076 — Ellison: "I was actually not a party to that decision."
+- Bloomberg (Brody Ford, 9:18 PM UTC = 4:18 PM ET): https://news.bloomberglaw.com/privacy-and-data-security/oracles-ellison-defends-costly-us-contract-for-health-records — Ellison "denied that his friendship with President Donald Trump had any influence on a recent cost increase"; cap raised to $27B from $10B.
+- Reporter K. Sophie Will live posts (2:32 PM ET): https://x.com/ksophiewill/status/2131109889694945518 — Ellison says he had no part in discussions to increase the contract and did not discuss it with Trump.
+- Ellison written statement (congress.gov): https://www.congress.gov/119/meeting/house/119631/witnesses/HHRG-119-VR00-Wstate-EllisonL-20261210.pdf ; witness list 2:00 PM Cannon 360: https://www.congress.gov/119/meeting/house/119631/documents/HHRG-119-VR00-WList-20261210.pdf
+- Military Times Nov 19: https://www.militarytimes.com/news/pentagon-congress/2026/11/19/oracle-leaders-did-not-influence-negotiations-on-overrun-va-contract-ceo-testifies/ — modification awarded Aug 18, 2026, ceiling $26.94B; live at 19 VA medical centers; 26 more scheduled for 2027.
+- House VA Democrats Nov 19 release: https://democrats-veterans.house.gov/news/press-releases/ranking-member-takano-after-oracle-hearing-no-answers-on-175-billion-and-ellison-is-next — ~$10B -> ~$27B; 19 of 170 sites.
+- NPR Dec 10 preview: https://www.npr.org/2026/12/10/nx-s1-6068610/oracle-chairman-larry-ellison-appears-before-house-veterans-affairs-committee
+- $45M figure is WSJ-reported; Ellison confirmed "Yes" on hearing video. No NBC used.
