@@ -1,0 +1,9 @@
+# BREAKING: DOJ condemnation suits for Big Bend-area border wall survey access — Dec 10, 2026 (drafted ~7:55 PM ET, not posted)
+Previously "single report — draft only if confirmed widely"; now confirmed by Texas Tribune/Inside Climate News, Marfa Public Radio, Big Bend Sentinel, NPR (per Ali Bradley), The Hill (5:55 PM ET Dec 10). No AP yet. Lower priority than a national breaker.
+- Texas Tribune / ICN (Dec 9): DOJ filed seven suits in W.D. Tex. seeking survey access for border barriers, lighting, cameras, sensors; first suit Dec 3 vs Concepcion Prieto, 88; SCOTUS Nov 9 cleared construction to continue during litigation; after surveys, govt typically negotiates and can invoke eminent domain. https://www.texastribune.org/2026/12/09/texas-big-bend-border-wall-lawsuits-landowners/
+- Marfa Public Radio (Dec 9): seven condemnation suits, nearly 5,700 acres in Presidio and Hudspeth counties. https://www.marfapublicradio.org/news/2026-12-09/trump-administration-moves-to-seize-private-land-for-big-bend-area-border-wall
+- Big Bend Sentinel (Dec 10): one-year easement, $100 initial payment for Prieto's 639 acres. https://bigbendsentinel.com/2026/12/10/the-big-bend-sentinel-december-10-2026/
+- The Hill (Dec 10, 5:55 PM ET): at least eight cases, ~5,715 acres; DHS/CBP no comment; officials say no wall inside the park. https://thehill.com/policy/energy-environment/6273416-texas-big-bend-border-construction-eminent-domain/
+- Congress.gov S.1112 (passed House by voice vote Dec 9, 2026; bars eminent domain; ~6,100 acres by donation/exchange — separate land). https://www.congress.gov/bill/119th-congress/senate-bill/1112/text ; Texas Tribune https://www.texastribune.org/2026/12/09/texas-big-bend-national-park-expansion-border-land-cornyn/
+- X: Ali Bradley (NewsNation) https://x.com/AliBradleyTV/status/2130806090761728224
+- No NBC. No Whip vote data. Tweet has one number (5,700).
