@@ -1,0 +1,9 @@
+# BREAKING: Murkowski on $300M TikTok settlement money for Trump's D.C. projects — Dec 10, 2026 (drafted ~8:25 PM ET, not posted)
+Whip issue: government-corruption-ethics. Target: quote of Manu Raju https://x.com/mkraju/status/2131194021615702046 (8:07 PM ET; full note_tweet read; 73s video).
+- Raju/CNN: Murkowski: "Ask yourself what your neighbor would say." ... "whether it is to be a triumphant arch or to build out golf course in Washington DC or beautify fountains, I think most would say: Huh, that just doesn't seem like the way it should be." Also cites groceries / filling the truck.
+- AP Dec 7 https://apnews.com/article/trump-tiktok-arch-ballroom-golf-course-e13fc5a55fc33ecde7366d77f4e59a00 — $300M from TikTok DOJ settlement for Trump's Washington projects (250-ft arch, ballroom, golf course), per VP Vance; projects launched without seeking approval or funding from Congress; Vance: Trump felt the capital "was a little rundown." (page fetch 403; lede via search index)
+- AP Dec 10 https://apnews.com/article/trump-tiktok-dc-arch-ballroom-vanity-projects-dcfbf7e9719f609a09a4a4fe605bbe6c — critics say transfer to NPS account illegal; parks maintenance backlog.
+- NPR Dec 7 https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money — White House: "The use of these funds was thoroughly vetted and found to be legal by the Department of Justice"; two federal judges blocked the arch; August settlement over children's data.
+- NYT via Philadelphia Inquirer Dec 7 https://www.inquirer.com/politics/nation/trump-administration-tiktok-settlement-20261207.html — such payments in the past often went to the Treasury; NPS donation account; Interior: "at no cost to taxpayers"; AG Blanche defended legality.
+- SCMP Dec 7: Trump: "we're allowed to use that money to fix up the infrastructure."
+- No NBC. Tweet has one number ($300 million).
