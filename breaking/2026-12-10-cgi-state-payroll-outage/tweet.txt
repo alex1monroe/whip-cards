@@ -1,0 +1,3 @@
+UPDATE: State paychecks are now caught up too. Vendor CGI pulled its state payment platform offline after someone tried to get into its databases, and Illinois, Iowa, Arizona and Colorado warn pay could be late.
+
+Illinois says no data was taken. Will workers be paid on time?
