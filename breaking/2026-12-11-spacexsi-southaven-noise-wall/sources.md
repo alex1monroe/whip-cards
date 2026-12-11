@@ -1,0 +1,23 @@
+# SpaceXSI 64-ft sound wall, Southaven MS — Dec 11, 2026 (drafted ~1:50 PM ET, not posted, not scheduled)
+Framing: UPDATE. Earlier coverage: our Nov 30 reply to @SenatorHagerty on Colossus 2 power — https://x.com/whipcampaigns/status/2127450638913015908 (story map node x-whipcampaigns-2127450638913015908, thread data-centers). No earlier Whip post on Southaven noise. No story-map node added.
+Quote target: our Nov 30 post above (quote-tweet). Optional reply in thread: @KatieMiller https://x.com/KatieMiller/status/2131362882180759877
+
+## Core report (verified beyond the re-post)
+- WSJ, "Elon Musk Is Building a 64-Foot Wall Around His Data Center to Stop the Noise" (Dec 11, 2026) https://www.wsj.com/tech/elon-musk-is-building-a-64-foot-wall-around-his-data-center-to-stop-the-noise-d5bd04d3 (paywall; curl got a 401 bot check). WSJ's own posts: https://x.com/WSJ/status/2131339081002938528 (5:43 AM ET), https://x.com/WSJTech/status/2131336819681714228
+- CBS News (12:52 PM ET) https://www.cbsnews.com/news/elon-musk-wall-spacex-data-center-mississippi-noise/ — mayor announced the wall at the Dec 1 meeting; "assured me that they're 100% committed to us controlling this noise situation"; done by end of January 2027; SpaceX working with TVA for 1 GW; ~600-acre compound; resident Jason Haley has sued.
+- The Guardian https://www.theguardian.com/technology/2026/dec/11/elon-musk-wall-data-center-noise-complaints — WSJ: SpaceXSI did not respond; company has said plant/data centers are not a public nuisance; Aug statement "invested millions of dollars in sound walls, silencers, and next-gen turbines"; suits in Tennessee (Sept) and Mississippi ongoing.
+- The Independent https://www.independent.co.uk/news/world/americas/elon-musk-mississippi-data-center-wall-noise-b3101154.html — comparisons: border wall ~30 ft, Great Wall tallest ~46 ft; buyout offers to Colonial Hills homeowners who agree not to join litigation (per WSJ).
+- Quartz https://qz.com/spacexsi-64-foot-sound-wall-mississippi-data-center-121126
+
+## Local / primary
+- Southaven Mayor Darren Musselwhite, Board of Aldermen meeting Dec 1, 2026: WREG https://wreg.com/news/local/xai-memphis/spacexsi-to-reduce-turbines-build-wall-to-control-noise-southaven-mayor-says/amp/ ; Local Memphis https://www.localmemphis.com/article/news/community/data-centers/southaven-spacexai-gas-turbines-update/522-85866243-3660-493c-ad0d-5f93335bfa4f ; Action News 5 (mayor's statement: wall around perimeter of the Stanton Road plant, 64 ft at highest land grade, timelines may change, acoustic engineers analyzing) https://www.actionnews5.com/2026/12/02/xai-planning-64-foot-wall-around-southaven-facility/
+  - Temporary turbines: 45 on Nov 30 -> 21 that week -> 12 by end of December (mayor), tied to TVA deal for up to 1 GW.
+- DeSoto Times (Dec 3) https://www.desototimes.com/news/spacexsi-to-build-buffer-wall-to-help-lessen-noise-in-southaven/article_21cf4120-c077-48a7-ba69-e042300b8f63.html — city monitors noise every three hours; levels around 50 dB, mayor says spikes are at times "grossly high"; suits cite levels above 60 dB.
+- MDEQ air permit No. 0680-00119, MZX Tech LLC, 2875 Stanton Road, issued Mar 11, 2026: 41 permanent gas turbines, ~1.2 GW (court copy https://storage.courtlistener.com/recap/gov.uscourts.msnd.52261/gov.uscourts.msnd.52261.20.27.pdf ; Mississippi Today https://mississippitoday.org/2026/03/10/xai-permit-approved-southaven/). Permit board rejected appeal Nov 2026 https://mississippitoday.org/2026/11/12/spacexai-air-permits-data-center-southaven/ . It is an air permit; it does not set noise limits.
+- H.R. 11352, Turn Down the Noise on Data Centers Act (Rep. Greg Landsman, D-OH), introduced Dec 10, 2026, referred to Energy & Commerce https://www.congress.gov/bill/119th-congress/house-bill/11352 ; press release https://landsman.house.gov/media/press-releases/landsman-introduces-bill-targeting-data-center-noise — EPA study in 180 days, guidance in 270 days, voluntary compliance certificate. Landsman X post https://x.com/RepGregLandsman/status/2131407920311009637
+- Trigger: unusual_whales 1:14 PM ET https://x.com/unusual_whales/status/2131452454210285657
+
+## Not used / unverified
+- "Southaven ordinance caps noise at 70 dB; recorded levels never above 63 dB" — only in @KatieMiller's post ("officials said"), likely from WSJ; ordinance text not checked. Dropped.
+- "Taller than the Great Wall" framing used by CBS/Guardian; card shows approx. heights from The Independent only.
+- WSJ said "Mississippi data center"; per Action News 5 the wall surrounds the power plant, not the data halls. Copy says "around the gas-turbine plant powering its Colossus data centers."
