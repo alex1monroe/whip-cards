@@ -7,5 +7,5 @@ Hook: The Kennedy Center, chaired by President Trump, put a price on "Administra
 5. The money: a Kazakhstan state fund wired $5M in Dec 2025 to name a lounge. (Wire receipt, Appendix p.29-32)
 6. The other side: White House and Kennedy Center did not immediately respond (WaPo). Records don't show anyone bought a package or got favorable treatment.
 7. What's next: four trustee lawmakers (Whitehouse, Warner, Beatty, Larsen) sent 19 questions on donor vetting, foreign gifts and access to Trump; answers due Dec 21. Points back to our Dec 10 Murkowski/TikTok-settlement quote (https://x.com/whipcampaigns/status/2131230090532905310) as the same government-ethics thread.
-8. Close question: Should a federally chartered arts center be allowed to sell access to officials' events?
+8. Close question: What rules should cover donor perks at the Kennedy Center?
 Slot: Fri Dec 11, 10:30 AM ET (after the 8:30 AM ET Murkowski thread and 9:30 AM ET ERCOT thread). If a BREAKING quote of WaPo is wanted before then, 8:00 AM ET Fri (overnight is off-hours).
