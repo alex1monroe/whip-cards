@@ -1,0 +1,3 @@
+- White House NSPM-19, Dec 11 2026 (Sec. 2 timelines; Sec. 3(c) funding conditions; Sec. 3(d) replacement-cost plan): https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/
+- AP: Trump orders federal cybersecurity review as AI-fueled attacks hit states: https://apnews.com/article/trump-cybersecurity-presidential-memorandum-ai-29551f3dce15430cab197919bfaa04f6
+- Earlier coverage: ../2026-12-11-maryland-cyber-emergency, ../2026-12-10-cgi-state-payroll-outage; live BREAKING https://x.com/whipcampaigns/status/2131096389513838785
