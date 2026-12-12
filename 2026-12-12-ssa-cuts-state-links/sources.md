@@ -1,0 +1,4 @@
+- AP (Geoff Mulvihill), Dec 12 2026: Social Security Administration cuts off some computer connections from states amid cyberattacks: https://apnews.com/article/cybersecurity-attacks-states-social-security-unemployment-90ae60c2ee614593815484c1bacf6930 (syndicated text verified via Seattle Times https://www.seattletimes.com/nation-world/nation/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/)
+- SSA spokesperson quote: "temporarily suspending connections with state unemployment insurance systems to ensure that no cyber incident can penetrate beyond its origination"
+- State status (AP, Sat afternoon): offline KS, MD, MO, TX; restored NJ, WI
+- Earlier coverage: ../2026-12-12-nspm19-cyber-grants (pending), ../2026-12-11-maryland-cyber-emergency; live BREAKING https://x.com/whipcampaigns/status/2131096389513838785
