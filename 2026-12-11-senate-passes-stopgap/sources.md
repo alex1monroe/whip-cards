@@ -1,0 +1,4 @@
+- AP breaking: https://x.com/AP/status/2131572418997031262
+- Senate Periodical Press Gallery: Agreed to, 82-14, motion to concur on H.R.1520 https://x.com/SenatePress/status/2131568827305713925
+- C-SPAN: https://x.com/cspan/status/2131569699758710877
+- House 344-74 (Dec 9): our post https://x.com/whipcampaigns/status/2130740579126436119
