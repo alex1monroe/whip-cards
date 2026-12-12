@@ -2,4 +2,4 @@ BREAKING: Georgia took its ACA marketplace offline for emergency security work a
 
 It moved the deadline for January coverage from Dec. 15 to Dec. 22.
 
-Is your state's marketplace working?
+Is your marketplace up?
