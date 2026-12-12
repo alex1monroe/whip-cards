@@ -1,0 +1,79 @@
+{
+  "output": "card.png",
+  "kicker": "WHIP DATA · DEC. 10 TO DEC. 11",
+  "headline": "ISSUE MOMENTUM",
+  "headline_accent": "MINIMUM WAGE HEATS UP",
+  "dek": "Online heat, day over day, across 61 issues.",
+  "graphic": {
+    "type": "momentum",
+    "sections": [
+      {
+        "kind": "up",
+        "title": "HEATING UP",
+        "rows": [
+          [
+            "UP 46%",
+            "Labor unions & minimum wage (No. 19 to No. 3)"
+          ],
+          [
+            "UP 58%",
+            "Housing shortage & rents"
+          ],
+          [
+            "UP 100%",
+            "Grid reliability & baseload power"
+          ]
+        ]
+      },
+      {
+        "kind": "hot",
+        "title": "HOT",
+        "rows": [
+          [
+            "NO. 1",
+            "Israel, Gaza & Middle East aid (flat)"
+          ],
+          [
+            "NO. 2",
+            "Capital punishment (up 4%)"
+          ],
+          [
+            "NO. 4",
+            "Ukraine aid & NATO commitments (down 3%)"
+          ]
+        ]
+      },
+      {
+        "kind": "down",
+        "title": "COOLING OFF",
+        "rows": [
+          [
+            "DOWN 17%",
+            "Crypto, digital assets & SEC (No. 2 to No. 12)"
+          ],
+          [
+            "DOWN 23%",
+            "Property & income tax relief"
+          ],
+          [
+            "DOWN 15%",
+            "Voter ID & election laws"
+          ]
+        ]
+      }
+    ]
+  },
+  "means": [
+    {
+      "label": "Online vs. voters:",
+      "text": "Electricity bills & data centers ranks No. 1 among single issues in voter polling (as of Dec. 7) but No. 8 online. Health care costs & insurance premiums ranks No. 2 in polling, No. 13 online. Cost of Living leads as a category."
+    },
+    {
+      "label": "Comparable days:",
+      "text": "61 issues had heat on both Dec. 10 and Dec. 11, with similar total volume."
+    }
+  ],
+  "date": "Dec. 12, 2026",
+  "sources": "Whip data: online heat is relative within each day; change compares Dec. 10 and Dec. 11, 2026 (61 issues with heat both days, similar volume). Movers ranked by heat points gained or lost, limited to issues with at least 500 messages both days. Voter priority from polling as of Dec. 7, 2026. Source: api.whipcampaigns.com/civic, pulled Dec. 12, 2026.",
+  "footer_right": "Whip data"
+}
