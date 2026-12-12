@@ -1,0 +1,4 @@
+- Gov. Moore press release, Dec 11 2026: https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc
+- AP: Maryland becomes first state to declare emergency over cyberattacks targeting government agencies: https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-f1b7a062c2e6266ad4f1fb999c92f292
+- AP (17 states / 7 offline, per government official): https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e
+- @GovWesMoore post: https://x.com/GovWesMoore/status/2131556395686240478
