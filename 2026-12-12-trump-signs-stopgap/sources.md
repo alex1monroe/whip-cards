@@ -1,0 +1,3 @@
+- Pool via Jake Sherman: https://x.com/JakeSherman/status/2131810675320312191
+- CNN (Trump told reporters he signed): https://x.com/CNN/status/2131812446469755100
+- Prior: ../2026-12-11-senate-passes-stopgap (Senate 82-14, AP; House 344-74)
