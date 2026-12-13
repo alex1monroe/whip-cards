@@ -1,0 +1,10 @@
+- AP results (both races; LA-5 call 10:03 PM ET, LA-6 call 10:09 PM ET; updated 10:13-10:14 PM ET): https://apnews.com/projects/elections-2026/louisiana-us-house-runoff-results/
+  - LA-5: Firment (R) 74,208 / 56.8%, Moore (D) 56,456 / 43.2%, est. 88% counted
+  - LA-6: Miguez (R) 64,176 / 57.2%, Banks (D) 48,059 / 42.8%, est. 71% counted
+- AP: "Louisiana decides final 2 midterm House seats in Saturday runoffs": https://apnews.com/article/louisiana-runoff-elections-house-b9fba71a11be23b2fb1c936eb7151830
+- AP Decision Notes (LA-6 redrawn to favor GOP; Cleo Fields seat): https://apnews.com/article/louisiana-runoff-election-congress-48eccf29506ea83e797ca5790827858b
+- DDHQ LA-6 call 9:40 PM ET: https://x.com/DecisionDeskHQ/status/2131942526911176707
+- DDHQ LA-5 call 9:51 PM ET: https://x.com/DecisionDeskHQ/status/2131945011805851831
+- DDHQ context (Trump +30 in both in 2024): https://x.com/DecisionDeskHQ/status/2131896423432196575
+- House seat tally NOT used (only unverified X posts).
+- Story map: no prior Louisiana/runoff @whipcampaigns post. Nearest election thread: georgia-runoffs (air stories only, no X post).
