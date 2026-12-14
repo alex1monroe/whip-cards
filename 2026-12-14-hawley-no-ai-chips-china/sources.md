@@ -1,0 +1,4 @@
+- CBS News, Dec 14, 2026 (Nikole Killion): https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/
+- Sen. Hawley press release, Dec 14, 2026: https://www.hawley.senate.gov/hawley-introduces-legislation-to-bar-ai-exports-to-china/
+- Hawley X post quoted: https://x.com/HawleyMO/status/2132504703787262291
+- Huang quote ("NVIDIA chips have been diverted to China") per CBS, from House Intelligence Committee opening statement.
