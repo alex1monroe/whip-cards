@@ -1,0 +1,8 @@
+- Reuters exclusive (Raphael Satter), Dec 14 2026, via CNA: https://www.channelnewsasia.com/business/exclusive-us-space-energy-and-patent-agencies-hit-new-ai-hacking-wave-data-shows-6714991
+  - Fresh wave of AI-powered hacks hit NASA, DOE, the Patent Office and nearly 80 other federal, state and local agencies after disclosure of a flaw in Microsoft IIS, per data reviewed by Reuters (data revealed about 80 victims).
+  - Other named victims: National Park Service, Oak Ridge National Laboratory, Nevada National Security Site, federal courts, Mississippi health dept., New Mexico environment dept., Kentucky state government.
+  - Reuters could not ascertain severity. For NASA, data indicated stolen credentials and mailbox files.
+  - DOE: teams "actively assessing the reported activity and have implemented appropriate measures, including securing DOE systems." Kentucky: detected malicious activity this week, isolated the server. NASA declined specifics; CISA did not respond; FBI declined.
+- Microsoft fix released Dec 8 (per Huntress/Censys advisories on CVE-2026-142748, "NemesIIS") — per brief; not independently fetched; not used on card.
+- Grid of ~80 squares is illustrative (approximate count); highlighted squares mark six named victims, positions not meaningful.
+- UPDATE to Whip's Dec 10 BREAKING on AI-driven cyberattacks on state unemployment systems.
