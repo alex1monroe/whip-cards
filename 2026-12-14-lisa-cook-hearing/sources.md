@@ -1,0 +1,6 @@
+- AP, Dec 11 2026: https://apnews.com/article/trump-cook-federal-reserve-0b581df281c3cff9ceb78857a88be5a9
+  - Closed-door White House committee hearing Mon Dec 14 (Roosevelt Room) on whether Trump has "cause" to fire Fed Gov. Lisa Cook over mortgage-fraud allegations; Cook denies wrongdoing, won't attend; lawyers call it an "ambush".
+- CNBC, Dec 14 2026: https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html (also WaPo Dec 14)
+  - Hassett (one of 3 panel members) to Cook's attorneys: "we are told that there is no active DOJ criminal investigation into you." Only DOJ civil attorneys attend.
+  - Abbe Lowell: "If there is not even probable cause to charge Governor Cook, there certainly cannot be legal 'cause' to remove her."
+  - Federal Reserve Act allows removal "for cause" but does not define cause.
