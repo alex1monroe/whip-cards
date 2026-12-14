@@ -1,0 +1,9 @@
+- AP, Dec 14, 2026 (headline + lede only; full-text fetch got a 403): https://apnews.com/article/comey-trump-classified-leak-justice-82b662c2631bdd52ae4c3007cf546a98
+- AP, Oct 26, 2026 (DOJ filed a "criminal information"): https://apnews.com/article/comey-trump-fbi-director-prosecution-8479bdbf1bcdeeae313b453a3cd0c544
+- NBC News, Dec 14, 2026 (Reilly/Grumbach): https://www.nbcnews.com/politics/justice-department/judge-tosses-another-trump-administration-effort-charge-james-comey-rcna614601
+- CNBC, Dec 14, 2026 3:37 PM EST (Mangan; Trump reaction at Doral): https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html
+- Politico, Dec 14, 2026 (Cheney/Gerstein): https://www.politico.com/news/2026/12/14/james-comey-classified-information-case-charges-ruling
+- Washington Post, Dec 14, 2026 ("third criminal case"): https://www.washingtonpost.com/national-security/2026/12/14/federal-charges-accusing-james-comey-leaking-media-are-dismissed/
+- Docket, U.S. v. Comey, 1:26-cr-00229 (D.D.C.), info filed Oct 5, 2026, unsealed Oct 26: https://www.courtlistener.com/docket/75020960/united-states-v-comey/
+- Case 1 (E.D. Va. indictment Sep 25, 2025; dismissed Nov 24, 2025, Halligan appointment): https://www.reuters.com/world/us-judge-tosses-case-against-ex-fbi-chief-comey-rebuking-trump-prosecutor-2025-11-24/
+- Quote option: Kyle Cheney (Politico), 3:28 PM ET: https://x.com/kyledcheney/status/2132573353689145840
