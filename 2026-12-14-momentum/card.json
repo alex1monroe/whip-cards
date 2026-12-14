@@ -13,33 +13,25 @@
         "rows": [
           [
             "UP 20%",
-            "Homelessness & poverty (No. 24 to No. 17)"
+            "Homelessness & poverty"
           ],
           [
             "UP 11%",
-            "Medicare & Social Security solvency (No. 11 to No. 8)"
+            "Medicare & Social Security solvency"
           ],
           [
             "UP 6%",
-            "Ukraine aid & NATO commitments (No. 4 to No. 2)"
+            "Ukraine aid & NATO commitments"
           ]
         ]
       },
       {
         "kind": "hot",
-        "title": "HOT",
+        "title": "HOLDING STEADY",
         "rows": [
           [
-            "NO. 1",
-            "Israel, Gaza & Middle East aid (flat)"
-          ],
-          [
-            "NO. 2",
-            "Ukraine aid & NATO commitments (up 6%)"
-          ],
-          [
-            "NO. 3",
-            "Mental health & youth crisis (up 1%)"
+            "FLAT",
+            "Israel, Gaza & Middle East aid"
           ]
         ]
       },
@@ -49,15 +41,15 @@
         "rows": [
           [
             "DOWN 12%",
-            "Electricity bills & data centers (No. 13 to No. 18)"
+            "Electricity bills & data centers"
           ],
           [
             "DOWN 17%",
-            "Southern border security & wall (No. 29 to No. 37)"
+            "Southern border security & wall"
           ],
           [
             "DOWN 19%",
-            "Sanctuary cities & ICE cooperation (No. 36 to No. 41)"
+            "Sanctuary cities & ICE cooperation"
           ]
         ]
       }
@@ -65,15 +57,11 @@
   },
   "means": [
     {
-      "label": "Online vs. voters:",
-      "text": "Health care costs & insurance premiums ranks No. 1 among single issues in voter polling (as of Dec. 7) but No. 16 online. Electricity bills & data centers ranks No. 2 in polling, No. 18 online. Cost of Living leads as a category."
-    },
-    {
       "label": "Comparable days:",
-      "text": "60 issues had heat on both Dec. 12 and Dec. 13, with similar total volume."
+      "text": "60 issues had heat on both Dec. 12 and Dec. 13, with similar total volume. Movers limited to issues with at least 500 messages both days."
     }
   ],
   "date": "Dec. 14, 2026",
-  "sources": "Whip data: online heat is relative within each day; change compares Dec. 12 and Dec. 13, 2026 (60 issues with heat both days, similar volume). Movers limited to issues with at least 500 messages both days. Voter priority from polling as of Dec. 7, 2026. Source: api.whipcampaigns.com/civic, pulled Dec. 14, 2026.",
-  "footer_right": "Whip data"
+  "sources": "Source: Whip data, online heat change Dec. 12 to Dec. 13, 2026. Pulled Dec. 14, 2026.",
+  "footer_right": "Whip illustration"
 }

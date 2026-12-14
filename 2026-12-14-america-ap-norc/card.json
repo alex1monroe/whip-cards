@@ -1,0 +1,27 @@
+{
+  "layout": "gap",
+  "output": "card",
+  "kicker": "NEW · POLL",
+  "date": "Dec. 14, 2026",
+  "headline": "What Americans want Washington to fix in 2027",
+  "gap": {
+    "from": {
+      "date": "",
+      "text": ""
+    },
+    "big": "*2 IN 3*",
+    "big_sub": "name prices a 2027 priority",
+    "to": {
+      "date": "",
+      "text": ""
+    },
+    "big_size": {
+      "tall": 340,
+      "wide": 280
+    }
+  },
+  "other_side": "Few confident DC can deliver",
+  "source": "Source: AP-NORC poll, Nov. 20–23, 2026",
+  "footer_right": "Whip illustration",
+  "art": "none"
+}
