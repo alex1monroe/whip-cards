@@ -1,0 +1,76 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:'Anton';src:url('file:///usr/share/fonts/truetype/sand-box/google/Anton/Anton-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Archivo Black';src:url('file:///usr/share/fonts/truetype/sand-box/google/Archivo Black/ArchivoBlack-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Bebas Neue';src:url('file:///usr/share/fonts/truetype/sand-box/google/Bebas Neue/BebasNeue-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Medium.ttf') format('truetype');font-weight:500}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-SemiBold.ttf') format('truetype');font-weight:600}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Bold.ttf') format('truetype');font-weight:700}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-ExtraBold.ttf') format('truetype');font-weight:800}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Black.ttf') format('truetype');font-weight:900}
+@font-face{font-family:'Inter';src:url('file:///usr/share/fonts/truetype/sand-box/google/Inter/Inter-VariableFont_opsz,wght.ttf') format('truetype');font-weight:100 900}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1200px;height:675px;background:#09090b;color:#f4f0e6;overflow:hidden;position:relative}
+body{font-family:'Barlow Condensed',sans-serif}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.045;mix-blend-mode:overlay;z-index:8;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.topbar{position:absolute;top:0;left:0;right:0;height:7px;background:linear-gradient(90deg,#ffcc00 0%,#ff2d2a 55%,#ffcc00 100%);z-index:4}
+.brand{position:absolute;top:28px;left:48px;right:48px;display:flex;align-items:center;gap:12px;z-index:4}
+.logo{background:#ffcc00;color:#09090b;font-family:'Archivo Black',sans-serif;font-size:15px;letter-spacing:.14em;padding:5px 10px 4px;line-height:1}
+.handle{color:#8a867c;font-weight:700;font-size:16px;letter-spacing:.16em;text-transform:uppercase}
+.brand-rule{flex:1;height:1px;background:#222226;margin-left:8px}
+.footer{position:absolute;left:48px;right:48px;bottom:14px;z-index:4;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #1c1c20;padding-top:8px;font-family:'Inter',sans-serif;font-size:11px;font-weight:500;letter-spacing:.04em;color:#6c6a64}
+
+body{background:radial-gradient(ellipse at 70% 34%,#5a0f14 0%,#2a0a0e 44%,#09090b 84%)}
+.tag{position:absolute;top:76px;left:48px;display:flex;align-items:center;gap:12px;background:#141418;border:2px solid #ff2d2a;font-family:'Archivo Black',sans-serif;font-size:17px;letter-spacing:.14em;padding:6px 14px 5px;z-index:5}
+.tl{color:#ffcc00} .tc{color:#f4f0e6} .y{color:#ffcc00}
+.h1{position:absolute;left:48px;right:48px;top:124px;font-family:'Anton',sans-serif;font-size:56px;line-height:1.0;color:#f4f0e6;letter-spacing:.01em;z-index:5;white-space:nowrap}
+.flow{position:absolute;left:48px;right:48px;top:210px;height:250px;z-index:5;background:rgba(10,10,14,.9);border-top:4px solid #c8c4ba;display:flex;align-items:stretch}
+.cal{position:relative;width:812px;padding:26px 0 0 24px}
+.cells{display:flex;gap:6px}
+.c{width:52px;height:64px;background:#1c1c22;border:2px solid #2c2c34;text-align:center;padding-top:6px}
+.c .m{font-family:'Archivo Black',sans-serif;font-size:10px;letter-spacing:.12em;color:#8a867c}
+.c .d{font-family:'Anton',sans-serif;font-size:30px;line-height:1.1;color:#f4f0e6}
+.warn{border-color:#ffcc00;background:#2a2410} .warn .m{color:#ffcc00}
+.down{background:#5a1216;border-color:#8a1c20} .down .m{color:#ffb3b0}
+.now{background:#ff2d2a;border-color:#ffcc00;box-shadow:0 0 0 2px #ffcc00} .now .m{color:#09090b} .now .d{color:#09090b}
+.bar{position:absolute;left:82px;top:98px;width:690px;height:22px;border-left:3px solid #ff2d2a;border-right:3px solid #ff2d2a;display:flex;align-items:center;justify-content:center}
+.bar:before{content:"";position:absolute;left:0;right:0;top:10px;height:2px;background:#ff2d2a}
+.bar span{position:relative;background:#0c0c10;padding:0 12px;font-family:'Archivo Black',sans-serif;font-size:13px;letter-spacing:.14em;color:#ff6b68}
+.lab{position:absolute;top:134px;width:210px}
+.lab .k{font-family:'Archivo Black',sans-serif;font-size:15px;letter-spacing:.12em;color:#8a867c}
+.lab .t{font-family:'Anton',sans-serif;font-size:28px;line-height:1.05;color:#f4f0e6;margin-top:6px}
+.l1{left:24px;width:170px} .l1 .k{color:#ffcc00}
+.l2{left:250px;width:200px} .l2 .k{color:#ff6b68}
+.l3{right:40px;text-align:right} .l3 .k,.l3 .t{color:#ffcc00} .l3 .t{font-size:31px}
+.stat{flex:1;border-left:2px solid #2c2c34;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 18px}
+.stat .n{font-family:'Anton',sans-serif;font-size:92px;line-height:1;color:#ffcc00}
+.stat .s{font-family:'Anton',sans-serif;font-size:28px;line-height:1.05;color:#f4f0e6;margin-top:8px}
+.strip{position:absolute;left:48px;right:48px;top:480px;height:120px;z-index:5;background:rgba(14,14,18,.94);border-top:4px solid #ffcc00;display:flex;align-items:center;gap:34px;padding:12px 28px}
+.wt{font-family:'Anton',sans-serif;font-size:40px;line-height:.95;color:#ffcc00;flex:0 0 auto}
+.mt{font-family:'Inter',sans-serif;font-weight:800;font-size:26px;line-height:1.18;letter-spacing:-.01em;color:#f4f0e6}
+</style></head>
+<body>
+<div class="topbar"></div>
+<div class="brand"><div class="logo">WHIP</div><div class="handle">@whipcampaigns</div><div class="brand-rule"></div></div>
+
+<div class="footer"><span>Sources: Principal service update (Dec. 12), Newsweek (Dec. 14), NPR (Dec. 11)</span><span>Whip illustration</span></div>
+<div class="tag"><span class="tl">BREAKING</span><span class="tc">RETIREMENT</span></div>
+<div class="h1">PRINCIPAL 401(K) OUTAGE HITS <span class="y">DAY 12</span></div>
+<div class="flow">
+  <div class="cal">
+    <div class="cells"><div class="c warn"><div class="m">DEC</div><div class="d">2</div></div><div class="c down"><div class="m">DEC</div><div class="d">3</div></div><div class="c down"><div class="m">DEC</div><div class="d">4</div></div><div class="c down"><div class="m">DEC</div><div class="d">5</div></div><div class="c down"><div class="m">DEC</div><div class="d">6</div></div><div class="c down"><div class="m">DEC</div><div class="d">7</div></div><div class="c down"><div class="m">DEC</div><div class="d">8</div></div><div class="c down"><div class="m">DEC</div><div class="d">9</div></div><div class="c down"><div class="m">DEC</div><div class="d">10</div></div><div class="c down"><div class="m">DEC</div><div class="d">11</div></div><div class="c down"><div class="m">DEC</div><div class="d">12</div></div><div class="c down"><div class="m">DEC</div><div class="d">13</div></div><div class="c down now"><div class="m">DEC</div><div class="d">14</div></div></div>
+    <div class="bar"><span>12-DAY OUTAGE</span></div>
+    <div class="lab l1"><div class="k">DEC 2</div><div class="t">Suspicious activity found</div></div>
+    <div class="lab l2"><div class="k">DEC 3</div><div class="t">Systems taken offline</div></div>
+    <div class="lab l3"><div class="k">TODAY</div><div class="t">Still down for some</div></div>
+  </div>
+  <div class="stat"><div class="n">11.3M</div><div class="s">eligible participants on its plans</div></div>
+</div>
+<div class="strip">
+  <div class="wt">WHAT THIS<br>MEANS</div>
+  <div class="mt">Savings stay invested, per Principal, but some savers still can&rsquo;t get into online accounts. No restore date yet.</div>
+</div>
+
+<div class="grain"></div>
+</body></html>
