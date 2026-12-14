@@ -1,0 +1,60 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:'Anton';src:url('file:///usr/share/fonts/truetype/sand-box/google/Anton/Anton-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Archivo Black';src:url('file:///usr/share/fonts/truetype/sand-box/google/Archivo Black/ArchivoBlack-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Bebas Neue';src:url('file:///usr/share/fonts/truetype/sand-box/google/Bebas Neue/BebasNeue-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Medium.ttf') format('truetype');font-weight:500}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-SemiBold.ttf') format('truetype');font-weight:600}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Bold.ttf') format('truetype');font-weight:700}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-ExtraBold.ttf') format('truetype');font-weight:800}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Black.ttf') format('truetype');font-weight:900}
+@font-face{font-family:'Inter';src:url('file:///usr/share/fonts/truetype/sand-box/google/Inter/Inter-VariableFont_opsz,wght.ttf') format('truetype');font-weight:100 900}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1200px;height:675px;background:#09090b;color:#f4f0e6;overflow:hidden;position:relative}
+body{font-family:'Barlow Condensed',sans-serif}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.045;mix-blend-mode:overlay;z-index:8;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.topbar{position:absolute;top:0;left:0;right:0;height:7px;background:linear-gradient(90deg,#ffcc00 0%,#ff2d2a 55%,#ffcc00 100%);z-index:4}
+.brand{position:absolute;top:28px;left:48px;right:48px;display:flex;align-items:center;gap:12px;z-index:4}
+.logo{background:#ffcc00;color:#09090b;font-family:'Archivo Black',sans-serif;font-size:15px;letter-spacing:.14em;padding:5px 10px 4px;line-height:1}
+.handle{color:#8a867c;font-weight:700;font-size:16px;letter-spacing:.16em;text-transform:uppercase}
+.brand-rule{flex:1;height:1px;background:#222226;margin-left:8px}
+.footer{position:absolute;left:48px;right:48px;bottom:14px;z-index:4;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #1c1c20;padding-top:8px;font-family:'Inter',sans-serif;font-size:11px;font-weight:500;letter-spacing:.04em;color:#6c6a64}
+
+body{background:radial-gradient(ellipse at 70% 34%,#5a0f14 0%,#2a0a0e 44%,#09090b 84%)}
+.tag{position:absolute;top:76px;left:48px;display:flex;align-items:center;gap:12px;background:#141418;border:2px solid #ff2d2a;font-family:'Archivo Black',sans-serif;font-size:17px;letter-spacing:.14em;padding:6px 14px 5px;z-index:5}
+.tl{color:#ffcc00} .tc{color:#f4f0e6} .y{color:#ffcc00}
+.h1{position:absolute;left:48px;right:48px;top:124px;font-family:'Anton',sans-serif;font-size:50px;line-height:1.0;color:#f4f0e6;letter-spacing:.01em;z-index:5;white-space:nowrap}
+.flow{position:absolute;left:48px;right:48px;top:210px;height:250px;z-index:5;background:rgba(10,10,14,.9);border-top:4px solid #c8c4ba;display:flex;align-items:flex-start;justify-content:space-between;padding:44px 22px 0}
+.st{width:228px;text-align:center;color:#c8c4ba}
+.ic{width:74px;height:74px;margin:0 auto} .ic svg{width:100%;height:100%}
+.hot{color:#ffcc00}
+.k{font-family:'Archivo Black',sans-serif;font-size:15px;letter-spacing:.12em;color:#8a867c;margin-top:14px}
+.hot .k{color:#ffcc00}
+.t{font-family:'Anton',sans-serif;font-size:30px;line-height:1.05;color:#f4f0e6;margin-top:8px}
+.hot .t{color:#ffcc00;font-size:33px}
+.ar{color:#ff2d2a;font-size:30px;flex:0 0 auto;margin-top:22px}
+.strip{position:absolute;left:48px;right:48px;top:480px;height:120px;z-index:5;background:rgba(14,14,18,.94);border-top:4px solid #ffcc00;display:flex;align-items:center;gap:34px;padding:12px 28px}
+.wt{font-family:'Anton',sans-serif;font-size:40px;line-height:.95;color:#ffcc00;flex:0 0 auto}
+.mt{font-family:'Inter',sans-serif;font-weight:800;font-size:28px;line-height:1.18;letter-spacing:-.01em;color:#f4f0e6}
+</style></head>
+<body>
+<div class="topbar"></div>
+<div class="brand"><div class="logo">WHIP</div><div class="handle">@whipcampaigns</div><div class="brand-rule"></div></div>
+
+<div class="footer"><span>Sources: Reuters; Washington Post (Dec. 14)</span><span>Whip illustration</span></div>
+<div class="tag"><span class="tl">BREAKING</span><span class="tc">&middot; ETHICS</span></div>
+<div class="h1">SENATOR PRESSES <span class="y">26 BALLROOM DONORS</span></div>
+<div class="flow">
+  <div class="st "><div class="ic"><svg viewBox="0 0 64 64"><rect x="6" y="14" width="52" height="36" rx="3" fill="none" stroke="currentColor" stroke-width="5"/><path d="M8 17 L32 36 L56 17" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/></svg></div><div class="k">SEN. BLUMENTHAL</div><div class="t">Letters to 26 donors</div></div>
+  <div class="st "><div class="ic"><svg viewBox="0 0 64 64"><rect x="10" y="6" width="44" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="5"/><rect x="10" y="25" width="44" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="5"/><rect x="10" y="44" width="44" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="5"/><circle cx="44" cy="13" r="3" fill="currentColor"/><circle cx="44" cy="32" r="3" fill="currentColor"/><circle cx="44" cy="51" r="3" fill="currentColor"/></svg></div><div class="k">INCLUDES</div><div class="t">Google, Apple, Amazon, Meta</div></div>
+  <div class="st "><div class="ic"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" fill="none" stroke="currentColor" stroke-width="5"/><text x="32" y="44" text-anchor="middle" font-family="Archivo Black" font-size="34" fill="currentColor">$</text></svg></div><div class="k">ALSO</div><div class="t">Brandon Lutnick, Cantor chair</div></div>
+  <div class="st hot"><div class="ic"><svg viewBox="0 0 64 64"><rect x="12" y="6" width="34" height="46" rx="3" fill="none" stroke="currentColor" stroke-width="5"/><line x1="19" y1="18" x2="39" y2="18" stroke="currentColor" stroke-width="4"/><line x1="19" y1="27" x2="39" y2="27" stroke="currentColor" stroke-width="4"/><circle cx="45" cy="45" r="14" fill="#09090b" stroke="#ff2d2a" stroke-width="5"/><line x1="35" y1="55" x2="55" y2="35" stroke="#ff2d2a" stroke-width="5"/></svg></div><div class="k">THE QUESTION</div><div class="t">Gifts tied to favors?</div></div>
+</div>
+<div class="strip">
+  <div class="wt">WHAT THIS<br>MEANS</div>
+  <div class="mt">A request for answers, not a finding. He says many donors had business pending before the administration.</div>
+</div>
+
+<div class="grain"></div>
+</body></html>

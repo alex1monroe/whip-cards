@@ -1,0 +1,3 @@
+- Reuters, Dec 14, 2026 12:59 PM EST (David Shepardson): https://www.streetinsider.com/Reuters/Senator+probes+if+firms+made+White+House+ballroom+donations+for+favorable+treatment/27470217.html
+- Washington Post, Dec 14, 2026: https://www.washingtonpost.com/politics/2026/12/14/white-house-ballroom-donors-pressed-allegations-favorable-treatment/ (26 donors)
+- Earlier Whip coverage: Nov 25 account/ballroom funding story.
