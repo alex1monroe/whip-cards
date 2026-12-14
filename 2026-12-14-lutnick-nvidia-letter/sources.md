@@ -1,0 +1,2 @@
+- Washington Post, Dec 14, 2026 (Ian Duncan): https://www.washingtonpost.com/technology/2026/12/14/senators-will-demand-lutnick-launch-crackdown-nvidia-chip-exports/
+  Draft letter reviewed by the Post; Warren-led bipartisan group; revoke Nvidia licenses for China and Southeast Asia; before Lutnick's Senate Banking testimony Thu Dec 17; asks Commerce to review whether Nvidia execs made false or misleading statements on H200 chips and Chinese military interest.
