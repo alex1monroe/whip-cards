@@ -1,0 +1,7 @@
+- USA Today, Dec 14 2026 (Maureen Groppe): https://www.usatoday.com/story/news/politics/2026/12/14/supreme-court-10-commandments-public-schools-texas/93189524007/
+  - Court on Dec 14 declined to hear disputes over Texas and Louisiana laws, allowing enforcement to continue.
+  - Texas mandate: King James Ten Commandments in a visible spot in every classroom.
+  - 1980: Court struck down a nearly identical law (establishment clause).
+  - 5th Circuit: 1980 reasoning jettisoned by 2022 praying-football-coach opinion.
+  - Challenger families: Judaism, Baha'ism, Christianity, Unitarian Universalism, no faith. Texas' outgoing AG urged the Court not to take the case; incoming AG says he won't defend the law.
+- Bloomberg Law (Dec 14 2026): same development (per brief; not independently fetched).
