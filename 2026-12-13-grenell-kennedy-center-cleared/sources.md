@@ -1,0 +1,3 @@
+- NYT via dnyuz repost (Dec 13, 2026): https://dnyuz.com/2026/12/13/white-house-settles-spat-among-aides-dismissing-alina-habba-mildons-graft-claims/ - investigators found accusations unsubstantiated; $17.6M was from DRC government to TX-AT for unrelated transaction; Grenell denied; Scharf to brief Trump before year end; Dems letter Dec 7.
+- Axios, Marc Caputo: https://www.axios.com/2026/12/14/grenell-habba-kennedy-center-case - "The accusations could not be substantiated"; Oct 9 Oval Office meeting; report not final, awaits Miller review per one source; Grenell, Habba, WH declined to comment.
+- Our earlier post: https://x.com/whipcampaigns/status/2131373643959554274
