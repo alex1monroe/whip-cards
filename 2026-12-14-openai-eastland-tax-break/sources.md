@@ -1,0 +1,3 @@
+- Semafor, Dec 14, 2026 (J.D. Capelouto): https://www.semafor.com/article/12/13/2026/openai-plans-new-texas-data-centers-on-land-owned-by-billionaire-fracking-family
+- OpenAI Project Primrose page: https://openai.com/compute-campus/project-primrose/
+- AP: no AP story found as of 12:15 PM ET.
