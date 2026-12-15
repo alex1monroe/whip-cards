@@ -1,6 +1,6 @@
 # Thread outline: 8 states sue over $1.1B RWE wind-lease deal (Dec 14, 2026) - DRAFT, not posted
 Issues: energy & power bills; government-corruption-ethics. Suggested slot: Tue Dec 15, 8:30 AM ET (inside 12 hours of the 9:09 PM ET alert). Re-check for an AP story or an Interior response first.
-Hook: The government paid $1.1 billion in August for a company to NOT build a wind farm off New York. Today 8 states sued to undo it.
+Hook: In August, the federal government agreed to pay a company $1.1 billion to NOT build a wind farm off New York. Today 8 states sued to undo it.
 1. BREAKING (card): 8 states sued in federal court in Brooklyn (E.D.N.Y.) to strike down Interior's $1.1B deal paying RWE's Community Offshore Wind to give up lease OCS-A 0539 in the New York Bight.
 2. The deal: signed Aug 4, 2026. Money comes from the Treasury's Judgment Fund. RWE must spend it on "conventional energy" (oil, gas or nuclear). RWE said it's buying into Louisiana LNG and gas turbines.
 3. The administration's case: the agreement says DOD raised classified national security concerns that would have blocked the lease. Burgum: Americans deserve energy "not one dependent on costly subsidies." Interior says the cancellations are lawful and voluntary.
