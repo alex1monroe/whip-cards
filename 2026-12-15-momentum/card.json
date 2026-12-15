@@ -1,0 +1,71 @@
+{
+  "output": "card.png",
+  "kicker": "WHIP DATA · DEC. 13 TO DEC. 14",
+  "headline": "ISSUE MOMENTUM",
+  "headline_accent": "AI CHIPS, CYBER HEAT UP",
+  "dek": "Online heat, day over day, across 60 issues.",
+  "graphic": {
+    "type": "momentum",
+    "sections": [
+      {
+        "kind": "up",
+        "title": "HEATING UP",
+        "rows": [
+          [
+            "UP 26%",
+            "AI chips & export controls"
+          ],
+          [
+            "UP 24%",
+            "Cyberattacks & ransomware"
+          ],
+          [
+            "UP 17%",
+            "AI regulation, deepfakes & safety"
+          ]
+        ]
+      },
+      {
+        "kind": "hot",
+        "title": "HOT, HOLDING",
+        "rows": [
+          [
+            "DOWN 2%",
+            "Israel, Gaza & Middle East aid"
+          ],
+          [
+            "UP 4%",
+            "Crypto, digital assets & SEC"
+          ]
+        ]
+      },
+      {
+        "kind": "down",
+        "title": "COOLING OFF",
+        "rows": [
+          [
+            "DOWN 29%",
+            "National debt & federal deficit"
+          ],
+          [
+            "DOWN 25%",
+            "Second Amendment & red flag laws"
+          ],
+          [
+            "DOWN 23%",
+            "Labor unions & minimum wage"
+          ]
+        ]
+      }
+    ]
+  },
+  "means": [
+    {
+      "label": "Comparable days:",
+      "text": "60 issues had heat on both Dec. 13 and Dec. 14, with similar total volume. Movers limited to issues with at least 500 messages both days."
+    }
+  ],
+  "date": "Dec. 15, 2026",
+  "sources": "Source: Whip data, online heat change Dec. 13 to Dec. 14, 2026. Pulled Dec. 15, 2026.",
+  "footer_right": "Whip illustration"
+}
