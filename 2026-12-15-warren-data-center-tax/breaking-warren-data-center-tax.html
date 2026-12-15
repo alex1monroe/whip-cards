@@ -1,0 +1,79 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:'Anton';src:url('file:///usr/share/fonts/truetype/sand-box/google/Anton/Anton-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Archivo Black';src:url('file:///usr/share/fonts/truetype/sand-box/google/Archivo Black/ArchivoBlack-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Bebas Neue';src:url('file:///usr/share/fonts/truetype/sand-box/google/Bebas Neue/BebasNeue-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Medium.ttf') format('truetype');font-weight:500}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-SemiBold.ttf') format('truetype');font-weight:600}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Bold.ttf') format('truetype');font-weight:700}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-ExtraBold.ttf') format('truetype');font-weight:800}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Black.ttf') format('truetype');font-weight:900}
+@font-face{font-family:'Inter';src:url('file:///usr/share/fonts/truetype/sand-box/google/Inter/Inter-VariableFont_opsz,wght.ttf') format('truetype');font-weight:100 900}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1200px;height:675px;background:#09090b;color:#f4f0e6;overflow:hidden;position:relative}
+body{font-family:'Barlow Condensed',sans-serif}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.045;mix-blend-mode:overlay;z-index:8;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.topbar{position:absolute;top:0;left:0;right:0;height:7px;background:linear-gradient(90deg,#ffcc00 0%,#ff2d2a 55%,#ffcc00 100%);z-index:4}
+.brand{position:absolute;top:28px;left:48px;right:48px;display:flex;align-items:center;gap:12px;z-index:4}
+.logo{background:#ffcc00;color:#09090b;font-family:'Archivo Black',sans-serif;font-size:15px;letter-spacing:.14em;padding:5px 10px 4px;line-height:1}
+.handle{color:#8a867c;font-weight:700;font-size:16px;letter-spacing:.16em;text-transform:uppercase}
+.brand-rule{flex:1;height:1px;background:#222226;margin-left:8px}
+.footer{position:absolute;left:48px;right:48px;bottom:14px;z-index:4;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #1c1c20;padding-top:8px;font-family:'Inter',sans-serif;font-size:11px;font-weight:500;letter-spacing:.04em;color:#6c6a64}
+
+body{background:radial-gradient(ellipse at 24% 60%,#7a2400 0%,#3a0e06 44%,#09090b 86%)}
+.tag{position:absolute;top:76px;left:48px;display:flex;align-items:center;gap:12px;background:#ff2d2a;font-family:'Archivo Black',sans-serif;font-size:17px;letter-spacing:.14em;padding:6px 14px 5px;z-index:5}
+.dot{width:10px;height:10px;border-radius:50%;background:#f4f0e6}
+.tl{color:#f4f0e6} .tc{color:#ffcc00} .y{color:#ffcc00}
+.h1{position:absolute;left:48px;right:40px;top:122px;font-family:'Anton',sans-serif;font-size:56px;line-height:1.0;color:#f4f0e6;letter-spacing:.01em;z-index:5;white-space:nowrap}
+.ct{font-family:'Archivo Black',sans-serif;font-size:14px;letter-spacing:.12em;color:#8a867c}
+.tiers{position:absolute;left:48px;top:204px;width:470px;height:272px;z-index:5;background:rgba(10,10,14,.9);border-top:4px solid #ffcc00;padding:14px 18px 10px}
+.steps{display:flex;align-items:flex-end;justify-content:space-around;height:222px;padding-top:6px}
+.sc{width:120px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.sv{font-family:'Anton',sans-serif;font-size:44px;line-height:1;color:#ffcc00;margin-bottom:4px}
+.sv.r{color:#ff2d2a;font-size:52px} .sv.mute{color:#6c6a64;font-size:34px}
+.sb{width:96px}
+.sl{font-family:'Archivo Black',sans-serif;font-size:13px;letter-spacing:.06em;color:#f4f0e6;margin-top:7px;line-height:1.25;height:34px}
+.sl i{font-family:'Inter',sans-serif;font-style:normal;font-weight:600;font-size:12px;letter-spacing:0;color:#8a867c}
+.rev{position:absolute;left:534px;right:48px;top:204px;height:272px;z-index:5;background:rgba(10,10,14,.9);border-top:4px solid #ff2d2a;padding:14px 18px 10px}
+.tot{position:absolute;left:18px;top:42px;display:flex;align-items:center;gap:10px;z-index:6}
+.tn{font-family:'Anton',sans-serif;font-size:52px;line-height:1;color:#ffcc00}
+.tl2{font-family:'Inter',sans-serif;font-weight:700;font-size:13px;line-height:1.3;color:#f4f0e6}
+.bars{position:absolute;left:18px;right:18px;bottom:10px;height:220px;display:flex;align-items:flex-end;gap:10px}
+.bc{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.bb{width:100%;background:linear-gradient(180deg,#ff6a3a,#c4331c)}
+.bc.hot .bb{background:linear-gradient(180deg,#ffcc00,#e0a800)}
+.bv{font-family:'Anton',sans-serif;font-size:20px;color:#ffcc00;margin-bottom:3px;height:24px}
+.by{font-family:'Archivo Black',sans-serif;font-size:12px;color:#8a867c;margin-top:5px}
+.strip{position:absolute;left:48px;right:48px;top:490px;height:118px;z-index:5;background:rgba(14,14,18,.94);border-top:4px solid #ffcc00;display:flex;align-items:center;gap:28px;padding:10px 26px}
+.wt{font-family:'Anton',sans-serif;font-size:38px;line-height:.95;color:#ffcc00;flex:0 0 auto}
+.mt{font-family:'Inter',sans-serif;font-weight:800;font-size:21px;line-height:1.25;letter-spacing:-.01em;color:#f4f0e6}
+.mt b{font-weight:900;color:#ffcc00}
+</style></head>
+<body>
+<div class="topbar"></div>
+<div class="brand"><div class="logo">WHIP</div><div class="handle">@whipcampaigns</div><div class="brand-rule"></div></div>
+
+<div class="footer"><span>Sources: Tax AI Data Centers Act (bill text); Sen. Warren release; Yale Budget Lab score (Dec. 8); TIME</span><span>Whip illustration &middot; Dec. 15, 2026</span></div>
+<div class="tag"><span class="dot"></span><span class="tl">BREAKING</span><span class="tc">&middot; DATA CENTERS</span></div>
+<div class="h1">WARREN BILL WOULD <span class="y">TAX AI DATA CENTERS&rsquo; POWER</span></div>
+<div class="tiers">
+  <div class="ct">TAX PER KWH &middot; BY PEAK POWER DEMAND</div>
+  <div class="steps">
+    <div class="sc"><div class="sv mute">0&cent;</div><div class="sb" style="height:10px;background:#3a3a40"></div><div class="sl">UNDER 20 MW<br><i>exempt</i></div></div>
+    <div class="sc"><div class="sv">10&cent;</div><div class="sb" style="height:100px;background:#ffcc00"></div><div class="sl">20&ndash;500 MW<br><i>&ldquo;large&rdquo;</i></div></div>
+    <div class="sc"><div class="sv r">20&cent;</div><div class="sb" style="height:200px;background:#ff2d2a"></div><div class="sl">OVER 500 MW<br><i>&ldquo;mega&rdquo;</i></div></div>
+  </div>
+</div>
+<div class="rev">
+  <div class="ct">PROJECTED REVENUE, $ BILLIONS PER YEAR</div>
+  <div class="tot"><span class="tn">$441B</span><span class="tl2">over 10 years<br>(2027&ndash;2036), Yale Budget Lab</span></div>
+  <div class="bars"><div class="bc hot"><div class="bv">$24.8B</div><div class="bb" style="height:77.1px"></div><div class="by">&rsquo;27</div></div><div class="bc"><div class="bv"></div><div class="bb" style="height:101.4px"></div><div class="by">&rsquo;28</div></div><div class="bc"><div class="bv"></div><div class="bb" style="height:110.7px"></div><div class="by">&rsquo;29</div></div><div class="bc"><div class="bv"></div><div class="bb" style="height:118.8px"></div><div class="by">&rsquo;30</div></div><div class="bc"><div class="bv"></div><div class="bb" style="height:128.7px"></div><div class="by">&rsquo;31</div></div><div class="bc"><div class="bv"></div><div class="bb" style="height:142.1px"></div><div class="by">&rsquo;32</div></div><div class="bc"><div class="bv"></div><div class="bb" style="height:155.5px"></div><div class="by">&rsquo;33</div></div><div class="bc"><div class="bv"></div><div class="bb" style="height:167.6px"></div><div class="by">&rsquo;34</div></div><div class="bc"><div class="bv"></div><div class="bb" style="height:178.5px"></div><div class="by">&rsquo;35</div></div><div class="bc hot"><div class="bv">$61.1B</div><div class="bb" style="height:190.0px"></div><div class="by">&rsquo;36</div></div></div>
+</div>
+<div class="strip">
+  <div class="wt">WHAT THIS<br>MEANS</div>
+  <div class="mt">Introduced, not law. Rate rises with inflation; university, government and tribal sites exempt. Yale&rsquo;s score says <b>some planned data centers may not get built</b>.</div>
+</div>
+
+<div class="grain"></div>
+</body></html>
