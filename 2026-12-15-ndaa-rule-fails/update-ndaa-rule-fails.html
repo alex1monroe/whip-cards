@@ -1,0 +1,78 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:'Anton';src:url('file:///usr/share/fonts/truetype/sand-box/google/Anton/Anton-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Archivo Black';src:url('file:///usr/share/fonts/truetype/sand-box/google/Archivo Black/ArchivoBlack-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Bebas Neue';src:url('file:///usr/share/fonts/truetype/sand-box/google/Bebas Neue/BebasNeue-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Medium.ttf') format('truetype');font-weight:500}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-SemiBold.ttf') format('truetype');font-weight:600}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Bold.ttf') format('truetype');font-weight:700}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-ExtraBold.ttf') format('truetype');font-weight:800}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Black.ttf') format('truetype');font-weight:900}
+@font-face{font-family:'Inter';src:url('file:///usr/share/fonts/truetype/sand-box/google/Inter/Inter-VariableFont_opsz,wght.ttf') format('truetype');font-weight:100 900}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1200px;height:675px;background:#09090b;color:#f4f0e6;overflow:hidden;position:relative}
+body{font-family:'Barlow Condensed',sans-serif}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.045;mix-blend-mode:overlay;z-index:8;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.topbar{position:absolute;top:0;left:0;right:0;height:7px;background:linear-gradient(90deg,#ffcc00 0%,#ff2d2a 55%,#ffcc00 100%);z-index:4}
+.brand{position:absolute;top:28px;left:48px;right:48px;display:flex;align-items:center;gap:12px;z-index:4}
+.logo{background:#ffcc00;color:#09090b;font-family:'Archivo Black',sans-serif;font-size:15px;letter-spacing:.14em;padding:5px 10px 4px;line-height:1}
+.handle{color:#8a867c;font-weight:700;font-size:16px;letter-spacing:.16em;text-transform:uppercase}
+.brand-rule{flex:1;height:1px;background:#222226;margin-left:8px}
+.footer{position:absolute;left:48px;right:48px;bottom:14px;z-index:4;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #1c1c20;padding-top:8px;font-family:'Inter',sans-serif;font-size:11px;font-weight:500;letter-spacing:.04em;color:#6c6a64}
+
+body{background:radial-gradient(ellipse at 22% 58%,#5a0a12 0%,#2a0a14 46%,#09090b 88%)}
+.tag{position:absolute;top:76px;left:48px;display:flex;align-items:center;gap:12px;background:#ff2d2a;font-family:'Archivo Black',sans-serif;font-size:17px;letter-spacing:.14em;padding:6px 14px 5px;z-index:5}
+.dot{width:10px;height:10px;border-radius:50%;background:#f4f0e6}
+.tl{color:#f4f0e6} .tc{color:#ffcc00} .r{color:#ffcc00}
+.h1{position:absolute;left:48px;right:40px;top:122px;font-family:'Anton',sans-serif;font-size:56px;line-height:1.0;color:#f4f0e6;letter-spacing:.01em;z-index:5;white-space:nowrap}
+.ct{font-family:'Archivo Black',sans-serif;font-size:14px;letter-spacing:.12em;color:#8a867c;margin-bottom:12px}
+.board{position:absolute;left:48px;top:204px;width:500px;height:272px;z-index:5;background:rgba(10,10,14,.9);border-top:4px solid #ff2d2a;padding:14px 18px 10px}
+.bar{display:flex;align-items:center;gap:12px;height:62px}
+.bl{width:52px;font-family:'Archivo Black',sans-serif;font-size:20px;color:#f4f0e6}
+.bt{flex:1;height:38px;background:#1c1c22}
+.bf{height:100%} .bf.y{background:#6a6a72} .bf.n{background:#ff2d2a}
+.bn{width:70px;text-align:right;font-family:'Anton',sans-serif;font-size:40px;color:#f4f0e6} .bn.n{color:#ff2d2a}
+.note{font-family:'Inter',sans-serif;font-weight:700;font-size:15px;color:#f4f0e6;margin-top:16px;line-height:1.35}
+.note b{color:#ffcc00}
+.tlp{position:absolute;left:564px;right:48px;top:204px;height:272px;z-index:5;background:rgba(10,10,14,.9);border-top:4px solid #ffcc00;padding:14px 18px 10px}
+.line{position:absolute;left:30px;right:30px;top:118px;height:4px;background:linear-gradient(90deg,#4a4a52 0%,#4a4a52 62%,#ff2d2a 74%,#4a4a52 86%)}
+.tls{position:absolute;left:14px;right:14px;top:62px;display:flex;justify-content:space-between}
+.ti{width:108px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.td{font-family:'Anton',sans-serif;font-size:22px;color:#f4f0e6;height:40px;display:flex;align-items:flex-end;line-height:1}
+.ti.now .td{color:#ff2d2a;font-size:28px} .ti.end .td{color:#ffcc00}
+.tk{width:18px;height:18px;border-radius:50%;background:#6a6a72;border:3px solid #09090b;margin-top:9px}
+.ti.now .tk{background:#ff2d2a;width:26px;height:26px;margin-top:5px;box-shadow:0 0 0 5px rgba(255,45,42,.3)}
+.ti.end .tk{background:#ffcc00}
+.tt{font-family:'Inter',sans-serif;font-weight:700;font-size:13px;line-height:1.28;color:#f4f0e6;margin-top:12px}
+.ti.now .tt{color:#ff2d2a;font-weight:900}
+.strip{position:absolute;left:48px;right:48px;top:490px;height:118px;z-index:5;background:rgba(14,14,18,.94);border-top:4px solid #ffcc00;display:flex;align-items:center;gap:28px;padding:10px 26px}
+.wt{font-family:'Anton',sans-serif;font-size:38px;line-height:.95;color:#ffcc00;flex:0 0 auto}
+.mt{font-family:'Inter',sans-serif;font-weight:800;font-size:20px;line-height:1.25;letter-spacing:-.01em;color:#f4f0e6}
+.mt b{font-weight:900;color:#ffcc00}
+</style></head>
+<body>
+<div class="topbar"></div>
+<div class="brand"><div class="logo">WHIP</div><div class="handle">@whipcampaigns</div><div class="brand-rule"></div></div>
+
+<div class="footer"><span>Sources: Punchbowl News; PBS NewsHour; CNN; Politico (Dec. 10). GOP no votes per floor reports, before official roll call.</span><span>Whip illustration &middot; Dec. 15, 2026</span></div>
+<div class="tag"><span class="dot"></span><span class="tl">UPDATE</span><span class="tc">&middot; DEFENSE BILL</span></div>
+<div class="h1">HOUSE REJECTS <span class="r">THE DEFENSE BILL RULE</span></div>
+<div class="board">
+  <div class="ct">NDAA RULE (H.RES. 1699) RULE FOR THE NDAA (H.RES. 1699) &middot; HOUSE FLOORmiddot; HOUSE VOTE</div>
+  <div class="bar"><div class="bl">YES</div><div class="bt"><div class="bf y" style="width:98.1%"></div></div><div class="bn">212</div></div>
+  <div class="bar"><div class="bl">NO</div><div class="bt"><div class="bf n" style="width:100%"></div></div><div class="bn n">216</div></div>
+  <div class="note">Held open <b>49 minutes</b>. Four Republicans stayed no: Burchett, Davidson, Massie, Spartz.</div>
+</div>
+<div class="tlp">
+  <div class="ct">HOW THE DEFENSE BILL GOT HERE</div>
+  <div class="line"></div>
+  <div class="tls"><div class="ti "><div class="td">DEC. 10</div><div class="tk"></div><div class="tt">Combined NDAA + FISA rule fails, 197&ndash;224</div></div><div class="ti "><div class="td">DEC. 14</div><div class="tk"></div><div class="tt">Rules splits the defense and FISA rules</div></div><div class="ti "><div class="td">1:52 PM</div><div class="tk"></div><div class="tt">FISA 702 vote pulled</div></div><div class="ti now"><div class="td">4:55 PM</div><div class="tk"></div><div class="tt">Defense bill rule fails, 212&ndash;216</div></div><div class="ti end"><div class="td">JAN. 3</div><div class="tk"></div><div class="tt">119th Congress ends</div></div></div>
+</div>
+<div class="strip">
+  <div class="wt">WHAT THIS<br>MEANS</div>
+  <div class="mt">The House can&rsquo;t start debate on the annual defense policy bill until it passes a rule. A version of the NDAA has passed <b>65 years in a row</b>. The FISA 702 vote is still off.</div>
+</div>
+
+<div class="grain"></div>
+</body></html>
