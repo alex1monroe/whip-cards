@@ -1,0 +1,66 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:'Anton';src:url('file:///usr/share/fonts/truetype/sand-box/google/Anton/Anton-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Archivo Black';src:url('file:///usr/share/fonts/truetype/sand-box/google/Archivo Black/ArchivoBlack-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Bebas Neue';src:url('file:///usr/share/fonts/truetype/sand-box/google/Bebas Neue/BebasNeue-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Medium.ttf') format('truetype');font-weight:500}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-SemiBold.ttf') format('truetype');font-weight:600}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Bold.ttf') format('truetype');font-weight:700}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-ExtraBold.ttf') format('truetype');font-weight:800}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Black.ttf') format('truetype');font-weight:900}
+@font-face{font-family:'Inter';src:url('file:///usr/share/fonts/truetype/sand-box/google/Inter/Inter-VariableFont_opsz,wght.ttf') format('truetype');font-weight:100 900}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1200px;height:675px;background:#09090b;color:#f4f0e6;overflow:hidden;position:relative}
+body{font-family:'Barlow Condensed',sans-serif}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.045;mix-blend-mode:overlay;z-index:8;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.topbar{position:absolute;top:0;left:0;right:0;height:7px;background:linear-gradient(90deg,#ffcc00 0%,#ff2d2a 55%,#ffcc00 100%);z-index:4}
+.brand{position:absolute;top:28px;left:48px;right:48px;display:flex;align-items:center;gap:12px;z-index:4}
+.logo{background:#ffcc00;color:#09090b;font-family:'Archivo Black',sans-serif;font-size:15px;letter-spacing:.14em;padding:5px 10px 4px;line-height:1}
+.handle{color:#8a867c;font-weight:700;font-size:16px;letter-spacing:.16em;text-transform:uppercase}
+.brand-rule{flex:1;height:1px;background:#222226;margin-left:8px}
+.footer{position:absolute;left:48px;right:48px;bottom:14px;z-index:4;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #1c1c20;padding-top:8px;font-family:'Inter',sans-serif;font-size:11px;font-weight:500;letter-spacing:.04em;color:#6c6a64}
+
+body{background:radial-gradient(ellipse at 30% 40%,#0b2a4a 0%,#0c1424 46%,#09090b 86%)}
+.tag{position:absolute;top:76px;left:48px;display:flex;align-items:center;gap:12px;background:#141418;border:2px solid #3fb6ff;font-family:'Archivo Black',sans-serif;font-size:17px;letter-spacing:.14em;padding:6px 14px 5px;z-index:5}
+.tl{color:#ffcc00} .tc{color:#f4f0e6} .y{color:#ffcc00}
+.h1{position:absolute;left:48px;right:40px;top:122px;font-family:'Anton',sans-serif;font-size:56px;line-height:1.0;color:#f4f0e6;letter-spacing:.01em;z-index:5;white-space:nowrap}
+.box{position:absolute;top:206px;height:256px;z-index:5;background:rgba(10,10,14,.9);border-top:4px solid #ff2d2a;padding:14px 22px}
+.b1{left:48px;width:572px} .b2{left:640px;right:48px;border-top-color:#c8c4ba}
+.lbl{font-family:'Archivo Black',sans-serif;font-size:14px;letter-spacing:.12em;color:#8a867c}
+.grid{display:flex;gap:18px;margin:16px 0 14px;height:80px;align-items:flex-end}
+.ic{width:56px}
+.key{display:flex;align-items:center;gap:12px;font-family:'Inter',sans-serif;font-weight:800;font-size:21px;color:#f4f0e6;margin-top:8px;line-height:1.15}
+.sw{width:18px;height:18px;flex:0 0 18px}
+.sw.dash{border:2.5px dashed #8a867c}
+.strip{position:absolute;left:48px;right:48px;top:480px;height:120px;z-index:5;background:rgba(14,14,18,.94);border-top:4px solid #ffcc00;display:flex;align-items:center;gap:34px;padding:12px 28px}
+.wt{font-family:'Anton',sans-serif;font-size:40px;line-height:.95;color:#ffcc00;flex:0 0 auto}
+.mt{font-family:'Inter',sans-serif;font-weight:800;font-size:25px;line-height:1.2;letter-spacing:-.01em;color:#f4f0e6}
+.mt b{color:#ffcc00}
+</style></head>
+<body>
+<div class="topbar"></div>
+<div class="brand"><div class="logo">WHIP</div><div class="handle">@whipcampaigns</div><div class="brand-rule"></div></div>
+
+<div class="footer"><span>Sources: DOT Office of Inspector General audit notice, Dec. 15, 2026; Reuters; Gothamist</span><span>Whip illustration</span></div>
+<div class="tag"><span class="tl">UPDATE</span><span class="tc">&middot; AIR SAFETY</span></div>
+<div class="h1">6 FAA CONTROLLERS <span class="y">FIRED FOR TIMECARD FRAUD</span></div>
+<div class="box b1">
+  <div class="lbl">FIRED BY DOT</div>
+  <div class="grid"><div class="ic"><svg viewBox="0 0 40 52" width="56" height="72"><circle cx="20" cy="12" r="10" fill="#ff2d2a"/><path d="M2 52 C2 32 10 26 20 26 C30 26 38 32 38 52 Z" fill="#ff2d2a"/></svg></div><div class="ic"><svg viewBox="0 0 40 52" width="56" height="72"><circle cx="20" cy="12" r="10" fill="#ff2d2a"/><path d="M2 52 C2 32 10 26 20 26 C30 26 38 32 38 52 Z" fill="#ff2d2a"/></svg></div><div class="ic"><svg viewBox="0 0 40 52" width="56" height="72"><circle cx="20" cy="12" r="10" fill="#ffcc00"/><path d="M2 52 C2 32 10 26 20 26 C30 26 38 32 38 52 Z" fill="#ffcc00"/></svg></div><div class="ic"><svg viewBox="0 0 40 52" width="56" height="72"><circle cx="20" cy="12" r="10" fill="#ffcc00"/><path d="M2 52 C2 32 10 26 20 26 C30 26 38 32 38 52 Z" fill="#ffcc00"/></svg></div><div class="ic"><svg viewBox="0 0 40 52" width="56" height="72"><circle cx="20" cy="12" r="10" fill="#ffcc00"/><path d="M2 52 C2 32 10 26 20 26 C30 26 38 32 38 52 Z" fill="#ffcc00"/></svg></div><div class="ic"><svg viewBox="0 0 40 52" width="56" height="72"><circle cx="20" cy="12" r="10" fill="#ffcc00"/><path d="M2 52 C2 32 10 26 20 26 C30 26 38 32 38 52 Z" fill="#ffcc00"/></svg></div></div>
+  <div class="key"><span class="sw" style="background:#ff2d2a"></span>2 left the LaGuardia tower early on March 22</div>
+  <div class="key"><span class="sw" style="background:#ffcc00"></span>4 more for timecard fraud</div>
+</div>
+<div class="box b2">
+  <div class="lbl">LAGUARDIA TOWER &middot; MARCH 22 COLLISION</div>
+  <div class="grid"><div class="ic"><svg viewBox="0 0 40 52" width="56" height="72"><circle cx="20" cy="12" r="10" fill="#f4f0e6"/><path d="M2 52 C2 32 10 26 20 26 C30 26 38 32 38 52 Z" fill="#f4f0e6"/></svg></div><div class="ic"><svg viewBox="0 0 40 52" width="56" height="72"><circle cx="20" cy="12" r="10" fill="#f4f0e6"/><path d="M2 52 C2 32 10 26 20 26 C30 26 38 32 38 52 Z" fill="#f4f0e6"/></svg></div><div class="ic empty"><svg viewBox="0 0 40 52" width="56" height="72"><circle stroke="#8a867c" stroke-width="2.5" stroke-dasharray="4 3" cx="20" cy="12" r="10" fill="none"/><path stroke="#8a867c" stroke-width="2.5" stroke-dasharray="4 3" d="M2 52 C2 32 10 26 20 26 C30 26 38 32 38 52 Z" fill="none"/></svg></div><div class="ic empty"><svg viewBox="0 0 40 52" width="56" height="72"><circle stroke="#8a867c" stroke-width="2.5" stroke-dasharray="4 3" cx="20" cy="12" r="10" fill="none"/><path stroke="#8a867c" stroke-width="2.5" stroke-dasharray="4 3" d="M2 52 C2 32 10 26 20 26 C30 26 38 32 38 52 Z" fill="none"/></svg></div></div>
+  <div class="key"><span class="sw" style="background:#f4f0e6"></span>2 controllers on duty</div>
+  <div class="key"><span class="sw dash"></span>4 were scheduled</div>
+</div>
+<div class="strip">
+  <div class="wt">WHAT THIS<br>MEANS</div>
+  <div class="mt">DOT&rsquo;s inspector general opened an audit of <b>how the FAA tracks controller hours</b>, at Sec. Duffy&rsquo;s request. The IG did not say the absences caused the crash.</div>
+</div>
+
+<div class="grain"></div>
+</body></html>
