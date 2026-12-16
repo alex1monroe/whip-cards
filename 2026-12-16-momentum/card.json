@@ -1,0 +1,61 @@
+{
+  "output": "card.png",
+  "kicker": "WHIP DATA · DEC. 15 SNAPSHOT",
+  "headline": "ISSUE MOMENTUM",
+  "headline_accent": "ISRAEL, UKRAINE LEAD ONLINE",
+  "dek": "The most-discussed issues online on Dec. 15, next to what voters rank highest.",
+  "graphic": {
+    "type": "momentum",
+    "sections": [
+      {
+        "kind": "hot",
+        "title": "TOP ONLINE HEAT · DEC. 15",
+        "rows": [
+          [
+            "NO. 1",
+            "Israel, Gaza & Middle East aid"
+          ],
+          [
+            "NO. 2",
+            "Ukraine aid & NATO commitments"
+          ],
+          [
+            "NO. 3",
+            "Capital punishment"
+          ]
+        ]
+      },
+      {
+        "kind": "up",
+        "title": "VOTERS' TOP PRIORITIES · POLLING AS OF DEC. 7",
+        "rows": [
+          [
+            "NO. 1",
+            "Cost of living (category)"
+          ],
+          [
+            "NO. 1",
+            "Health care costs & insurance premiums (single issue)"
+          ],
+          [
+            "NO. 2",
+            "Electricity bills & data centers"
+          ]
+        ]
+      }
+    ]
+  },
+  "means": [
+    {
+      "label": "Online vs. voters:",
+      "text": "The three loudest issues online rank No. 15 or lower of 61 with voters. Health care costs & insurance premiums, voters' No. 1 single issue, ranked No. 12 online."
+    },
+    {
+      "label": "Volume note:",
+      "text": "Heat is relative within the day; Dec. 14 had lighter volume."
+    }
+  ],
+  "date": "Dec. 16, 2026",
+  "sources": "Whip data. Online heat for Dec. 15, 2026, ranked within the day (58 issues scored). Heat is relative within the day; Dec. 14 had lighter volume. Voter priority from polling as of Dec. 7, 2026 (61 issues). Source: api.whipcampaigns.com/civic, pulled Dec. 16, 2026.",
+  "footer_right": "Whip data"
+}
