@@ -1,0 +1,77 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:'Anton';src:url('file:///usr/share/fonts/truetype/sand-box/google/Anton/Anton-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Archivo Black';src:url('file:///usr/share/fonts/truetype/sand-box/google/Archivo Black/ArchivoBlack-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Bebas Neue';src:url('file:///usr/share/fonts/truetype/sand-box/google/Bebas Neue/BebasNeue-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Medium.ttf') format('truetype');font-weight:500}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-SemiBold.ttf') format('truetype');font-weight:600}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Bold.ttf') format('truetype');font-weight:700}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-ExtraBold.ttf') format('truetype');font-weight:800}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Black.ttf') format('truetype');font-weight:900}
+@font-face{font-family:'Inter';src:url('file:///usr/share/fonts/truetype/sand-box/google/Inter/Inter-VariableFont_opsz,wght.ttf') format('truetype');font-weight:100 900}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1200px;height:675px;background:#09090b;color:#f4f0e6;overflow:hidden;position:relative}
+body{font-family:'Barlow Condensed',sans-serif}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.045;mix-blend-mode:overlay;z-index:8;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.topbar{position:absolute;top:0;left:0;right:0;height:7px;background:linear-gradient(90deg,#ffcc00 0%,#ff2d2a 55%,#ffcc00 100%);z-index:4}
+.brand{position:absolute;top:28px;left:48px;right:48px;display:flex;align-items:center;gap:12px;z-index:4}
+.logo{background:#ffcc00;color:#09090b;font-family:'Archivo Black',sans-serif;font-size:15px;letter-spacing:.14em;padding:5px 10px 4px;line-height:1}
+.handle{color:#8a867c;font-weight:700;font-size:16px;letter-spacing:.16em;text-transform:uppercase}
+.brand-rule{flex:1;height:1px;background:#222226;margin-left:8px}
+.footer{position:absolute;left:48px;right:48px;bottom:14px;z-index:4;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #1c1c20;padding-top:8px;font-family:'Inter',sans-serif;font-size:11px;font-weight:500;letter-spacing:.04em;color:#6c6a64}
+
+body{background:radial-gradient(ellipse at 30% 40%,#1a1f6b 0%,#10123a 46%,#09090b 86%)}
+.tag{position:absolute;top:76px;left:48px;display:flex;align-items:center;gap:12px;background:#141418;border:2px solid #3f8cff;font-family:'Archivo Black',sans-serif;font-size:17px;letter-spacing:.14em;padding:6px 14px 5px;z-index:5}
+.tl{color:#ffcc00} .tc{color:#f4f0e6} .y{color:#ffcc00}
+.h1{position:absolute;left:48px;right:40px;top:122px;font-family:'Anton',sans-serif;font-size:56px;line-height:1.0;color:#f4f0e6;letter-spacing:.01em;z-index:5;white-space:nowrap}
+.box{position:absolute;top:206px;height:256px;z-index:5;background:rgba(10,10,14,.9);border-top:4px solid #ffcc00;padding:14px 22px}
+.b1{left:48px;width:760px} .b2{left:828px;right:48px;border-top-color:#c8c4ba}
+.lbl{font-family:'Archivo Black',sans-serif;font-size:14px;letter-spacing:.12em;color:#8a867c}
+.vrow{display:flex;align-items:center;gap:14px;margin-top:18px}
+.vl{flex:0 0 86px;font-family:'Anton',sans-serif;font-size:28px;color:#f4f0e6;white-space:nowrap}
+.bar{display:flex;height:52px}
+.seg{height:52px;display:flex;align-items:center;padding-left:12px;font-family:'Anton',sans-serif;font-size:22px;color:#f4f0e6;white-space:nowrap;overflow:hidden}
+.keys{display:flex;gap:22px;margin-top:22px;font-family:'Inter',sans-serif;font-weight:800;font-size:16px;color:#f4f0e6}
+.keys i{display:inline-block;width:14px;height:14px;margin-right:7px;vertical-align:-1px}
+.step{display:flex;align-items:center;gap:10px;margin-top:9px;font-family:'Inter',sans-serif;font-weight:800;font-size:16px;line-height:1.15;color:#f4f0e6}
+.step em{font-style:normal;font-family:'Archivo Black',sans-serif;font-size:12px;letter-spacing:.08em;color:#8a867c;display:block}
+.step b{flex:0 0 26px;height:26px;display:flex;align-items:center;justify-content:center;font-size:15px;color:#09090b}
+.ok{background:#2fe08a} .x{background:#ff2d2a;color:#f4f0e6!important} .nx{background:#ffcc00}
+.strip{position:absolute;left:48px;right:48px;top:480px;height:120px;z-index:5;background:rgba(14,14,18,.94);border-top:4px solid #ffcc00;display:flex;align-items:center;gap:34px;padding:12px 28px}
+.wt{font-family:'Anton',sans-serif;font-size:40px;line-height:.95;color:#ffcc00;flex:0 0 auto}
+.mt{font-family:'Inter',sans-serif;font-weight:800;font-size:24px;line-height:1.2;letter-spacing:-.01em;color:#f4f0e6}
+.mt b{color:#ffcc00}
+</style></head>
+<body>
+<div class="topbar"></div>
+<div class="brand"><div class="logo">WHIP</div><div class="handle">@whipcampaigns</div><div class="brand-rule"></div></div>
+
+<div class="footer"><span>Sources: House Clerk, Roll Call 364 (S. 4668), Dec. 15, 2026 &middot; Senate Commerce Committee &middot; AP</span><span>Whip illustration</span></div>
+<div class="tag"><span class="tl">UPDATE</span><span class="tc">&middot; CONGRESS</span></div>
+<div class="h1">HOUSE PASSES COLLEGE SPORTS BILL <span class="y">218&ndash;205</span></div>
+<div class="box b1">
+  <div class="lbl">ROLL CALL 364 &middot; PROTECT COLLEGE SPORTS ACT (S. 4668)</div>
+  <div class="vrow"><div class="vl y">YES 218</div><div class="bar"><div class="seg" style="width:543.2px;background:#ff2d2a"><span>R 191</span></div><div class="seg" style="width:73.9px;background:#3f8cff"><span>D 26</span></div><div class="seg" style="width:2.8px;background:#c8c4ba"></div></div></div>
+  <div class="vrow"><div class="vl">NO 205</div><div class="bar"><div class="seg" style="width:59.7px;background:#ff2d2a"><span>R 21</span></div><div class="seg" style="width:523.3px;background:#3f8cff"><span>D 184</span></div></div></div>
+  <div class="keys">
+    <span><i style="background:#ff2d2a"></i>Republicans: 191 yes, 21 no</span>
+    <span><i style="background:#3f8cff"></i>Democrats: 26 yes, 184 no</span>
+    <span><i style="background:#c8c4ba"></i>Independent: 1 yes</span>
+  </div>
+</div>
+<div class="box b2">
+  <div class="lbl">THE PATH</div>
+  <div class="step"><b class="ok">&#10003;</b><div><em>SEPT.</em> Senate passes it 77&ndash;22</div></div>
+  <div class="step"><b class="x">&#10007;</b><div><em>DEC. 10</em> House rule vote fails</div></div>
+  <div class="step"><b class="ok">&#10003;</b><div><em>DEC. 15</em> Rule passes 213&ndash;211</div></div>
+  <div class="step"><b class="ok">&#10003;</b><div><em>DEC. 15</em> House passes amended bill</div></div>
+  <div class="step"><b class="nx">&#9654;</b><div><em>NEXT</em> Senate vote on House changes</div></div>
+</div>
+<div class="strip">
+  <div class="wt">WHAT THIS<br>MEANS</div>
+  <div class="mt">The House added a <b>20% cap on international athletes</b> and capped fired coaches&rsquo; buyouts at a year&rsquo;s salary. The Senate must pass those changes. No vote is set.</div>
+</div>
+
+<div class="grain"></div>
+</body></html>
