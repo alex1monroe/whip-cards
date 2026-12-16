@@ -1,0 +1,67 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:'Anton';src:url('file:///usr/share/fonts/truetype/sand-box/google/Anton/Anton-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Archivo Black';src:url('file:///usr/share/fonts/truetype/sand-box/google/Archivo Black/ArchivoBlack-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Bebas Neue';src:url('file:///usr/share/fonts/truetype/sand-box/google/Bebas Neue/BebasNeue-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Medium.ttf') format('truetype');font-weight:500}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-SemiBold.ttf') format('truetype');font-weight:600}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Bold.ttf') format('truetype');font-weight:700}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-ExtraBold.ttf') format('truetype');font-weight:800}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Black.ttf') format('truetype');font-weight:900}
+@font-face{font-family:'Inter';src:url('file:///usr/share/fonts/truetype/sand-box/google/Inter/Inter-VariableFont_opsz,wght.ttf') format('truetype');font-weight:100 900}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1200px;height:675px;background:#09090b;color:#f4f0e6;overflow:hidden;position:relative}
+body{font-family:'Barlow Condensed',sans-serif}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.045;mix-blend-mode:overlay;z-index:8;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.topbar{position:absolute;top:0;left:0;right:0;height:7px;background:linear-gradient(90deg,#ffcc00 0%,#ff2d2a 55%,#ffcc00 100%);z-index:4}
+.brand{position:absolute;top:28px;left:48px;right:48px;display:flex;align-items:center;gap:12px;z-index:4}
+.logo{background:#ffcc00;color:#09090b;font-family:'Archivo Black',sans-serif;font-size:15px;letter-spacing:.14em;padding:5px 10px 4px;line-height:1}
+.handle{color:#8a867c;font-weight:700;font-size:16px;letter-spacing:.16em;text-transform:uppercase}
+.brand-rule{flex:1;height:1px;background:#222226;margin-left:8px}
+.footer{position:absolute;left:48px;right:48px;bottom:14px;z-index:4;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #1c1c20;padding-top:8px;font-family:'Inter',sans-serif;font-size:11px;font-weight:500;letter-spacing:.04em;color:#6c6a64}
+
+body{background:radial-gradient(ellipse at 76% 40%,#5a0f1c 0%,#2a0a14 46%,#09090b 86%)}
+.tag{position:absolute;top:76px;left:48px;display:flex;align-items:center;gap:12px;background:#141418;border:2px solid #ffcc00;font-family:'Archivo Black',sans-serif;font-size:17px;letter-spacing:.14em;padding:6px 14px 5px;z-index:5}
+.tl{color:#ffcc00} .tc{color:#f4f0e6} .y{color:#ffcc00}
+.h1{position:absolute;left:48px;right:40px;top:122px;font-family:'Anton',sans-serif;font-size:56px;line-height:1.0;color:#f4f0e6;letter-spacing:.01em;z-index:5;white-space:nowrap}
+.quote{position:absolute;left:48px;top:206px;width:430px;height:256px;z-index:5;background:rgba(10,10,14,.9);border-top:4px solid #ffcc00;padding:6px 26px 18px;display:flex;flex-direction:column;justify-content:center}
+.qm{font-family:'Anton',sans-serif;font-size:96px;line-height:.7;color:#ffcc00;height:46px}
+.qt{font-family:'Inter',sans-serif;font-weight:800;font-size:31px;line-height:1.2;letter-spacing:-.01em;color:#f4f0e6}
+.qa{margin-top:16px;font-family:'Archivo Black',sans-serif;font-size:12.5px;letter-spacing:.1em;color:#8a867c;line-height:1.4}
+.chart{position:absolute;left:498px;right:48px;top:206px;height:256px;z-index:5;background:rgba(10,10,14,.9);border-top:4px solid #ff2d2a;padding:12px 22px 8px}
+.ct{font-family:'Archivo Black',sans-serif;font-size:14px;letter-spacing:.12em;color:#8a867c;margin-bottom:8px}
+.line{position:absolute;left:36px;top:52px;height:168px;width:4px;background:linear-gradient(#f4f0e6,#ffcc00)}
+.st{position:relative;height:53px;padding-left:46px}
+.node{position:absolute;left:6px;top:4px;width:20px;height:20px;border-radius:50%;border:4px solid #0a0a0e}
+.sd{font-family:'Anton',sans-serif;font-size:20px;line-height:1.05;letter-spacing:.03em}
+.sx{font-family:'Inter',sans-serif;font-weight:800;font-size:17.5px;line-height:1.15;color:#f4f0e6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip{position:absolute;left:48px;right:48px;top:480px;height:120px;z-index:5;background:rgba(14,14,18,.94);border-top:4px solid #ffcc00;display:flex;align-items:center;gap:34px;padding:12px 28px}
+.wt{font-family:'Anton',sans-serif;font-size:40px;line-height:.95;color:#ffcc00;flex:0 0 auto}
+.mt{font-family:'Inter',sans-serif;font-weight:800;font-size:20px;line-height:1.22;letter-spacing:-.01em;color:#f4f0e6}
+.mt b{color:#ffcc00}
+</style></head>
+<body>
+<div class="topbar"></div>
+<div class="brand"><div class="logo">WHIP</div><div class="handle">@whipcampaigns</div><div class="brand-rule"></div></div>
+
+<div class="footer"><span>Sources: Washington Post; CBS News (Strider Technologies review); Senate Banking Committee &middot; Sen. Slotkin on X, Dec. 16, 2026</span><span>Whip illustration</span></div>
+<div class="tag"><span class="tl">UPDATE</span><span class="tc">&middot; TECH &amp; AI</span></div>
+<div class="h1">CHINA&rsquo;S MILITARY SOUGHT <span class="y">BANNED NVIDIA CHIPS</span></div>
+<div class="quote">
+  <div class="qm">&ldquo;</div>
+  <div class="qt">We need to immediately ban China&rsquo;s access to these chips.</div>
+  <div class="qa">SEN. ELISSA SLOTKIN (D-MICH.) &middot; X VIDEO, DEC. 16</div>
+</div>
+<div class="chart">
+  <div class="ct">NVIDIA CHIPS &amp; CHINA&rsquo;S MILITARY &middot; TIMELINE</div>
+  <div class="line"></div>
+  <div class="st"><div class="node" style="background:#e8e3d6"></div><div class="sd" style="color:#e8e3d6">AUG. 2022</div><div class="sx">U.S. bars Nvidia A100 exports to China</div></div><div class="st"><div class="node" style="background:#e8e3d6"></div><div class="sd" style="color:#e8e3d6">OCT. 2024</div><div class="sx">PLA unit seeks barred H100s; records tie it to Malan Air Base</div></div><div class="st"><div class="node" style="background:#e8e3d6"></div><div class="sd" style="color:#e8e3d6">DEC. 15&ndash;16 &middot; RECORDS REVIEWED</div><div class="sx">64 of 304 PLA requests since 2023 sought restricted Nvidia gear</div></div><div class="st"><div class="node" style="background:#ffcc00"></div><div class="sd" style="color:#ffcc00">THU. DEC. 17 &middot; 9 AM ET</div><div class="sx">Lutnick testifies at Senate Banking on export controls</div></div>
+</div>
+<div class="strip">
+  <div class="wt">WHAT THIS<br>MEANS</div>
+  <div class="mt">The records show <b>requests</b>, not always delivery. Nvidia says it <b>opposes use</b> of its products by any adverse military and supports efforts to combat diversion. Commerce enforces the rules; <b>Lutnick faces senators Thursday</b>.</div>
+</div>
+
+<div class="grain"></div>
+</body></html>
