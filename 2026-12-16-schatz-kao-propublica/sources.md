@@ -4,7 +4,7 @@ Related prior post (context only, NBC credit flagged do_not_use_on_air): Schatz 
 Never cite KFF, Fortune, CNBC, WTOL, NBC.
 
 ## Primary
-- ProPublica, "Defense Contractor Told FBI He Illegally Bankrolled Top Senate Democrat's Campaign" (Asi Asher-Schapiro, Molly Redden, William Turton, Kirsten Berg), Dec 16, 2026 6:30 AM ET:
+- ProPublica, "Defense Contractor Told FBI He Illegally Bankrolled Top Senate Democrat's Campaign" (Avi Asher-Schapiro, Molly Redden, William Turton, Kirsten Berg), Dec 16, 2026 6:30 AM ET:
   https://www.propublica.org/article/brian-schatz-campaign-contributions-martin-kao-navatek
 - DOJ OPA press release 22-1023, Sept 27, 2022, "Former Government Contractor Executive Pleads Guilty to Unlawful Campaign Contributions":
   https://www.justice.gov/archives/opa/pr/former-government-contractor-executive-pleads-guilty-unlawful-campaign-contributions
