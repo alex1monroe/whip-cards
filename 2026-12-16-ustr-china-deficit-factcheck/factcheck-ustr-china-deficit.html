@@ -1,0 +1,72 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:'Anton';src:url('file:///usr/share/fonts/truetype/sand-box/google/Anton/Anton-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Archivo Black';src:url('file:///usr/share/fonts/truetype/sand-box/google/Archivo Black/ArchivoBlack-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Bebas Neue';src:url('file:///usr/share/fonts/truetype/sand-box/google/Bebas Neue/BebasNeue-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Medium.ttf') format('truetype');font-weight:500}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-SemiBold.ttf') format('truetype');font-weight:600}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Bold.ttf') format('truetype');font-weight:700}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-ExtraBold.ttf') format('truetype');font-weight:800}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Black.ttf') format('truetype');font-weight:900}
+@font-face{font-family:'Inter';src:url('file:///usr/share/fonts/truetype/sand-box/google/Inter/Inter-VariableFont_opsz,wght.ttf') format('truetype');font-weight:100 900}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1200px;height:675px;background:#09090b;color:#f4f0e6;overflow:hidden;position:relative}
+body{font-family:'Barlow Condensed',sans-serif}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.045;mix-blend-mode:overlay;z-index:8;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.topbar{position:absolute;top:0;left:0;right:0;height:7px;background:linear-gradient(90deg,#ffcc00 0%,#ff2d2a 55%,#ffcc00 100%);z-index:4}
+.brand{position:absolute;top:28px;left:48px;right:48px;display:flex;align-items:center;gap:12px;z-index:4}
+.logo{background:#ffcc00;color:#09090b;font-family:'Archivo Black',sans-serif;font-size:15px;letter-spacing:.14em;padding:5px 10px 4px;line-height:1}
+.handle{color:#8a867c;font-weight:700;font-size:16px;letter-spacing:.16em;text-transform:uppercase}
+.brand-rule{flex:1;height:1px;background:#222226;margin-left:8px}
+.footer{position:absolute;left:48px;right:48px;bottom:14px;z-index:4;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #1c1c20;padding-top:8px;font-family:'Inter',sans-serif;font-size:11px;font-weight:500;letter-spacing:.04em;color:#6c6a64}
+
+body{background:radial-gradient(ellipse at 70% 40%,#4a0f12 0%,#22090b 46%,#09090b 86%)}
+.tag{position:absolute;top:76px;left:48px;display:flex;align-items:center;gap:12px;background:#ffcc00;font-family:'Archivo Black',sans-serif;font-size:17px;letter-spacing:.14em;padding:6px 14px 5px;z-index:5}
+.tl{color:#09090b} .tc{color:#09090b} .y{color:#ffcc00}
+.h1{position:absolute;left:48px;right:40px;top:122px;font-family:'Anton',sans-serif;font-size:52px;line-height:1.0;color:#f4f0e6;letter-spacing:.01em;z-index:5;white-space:nowrap}
+.quote{position:absolute;left:48px;top:206px;width:440px;height:256px;z-index:5;background:rgba(10,10,14,.9);border-top:4px solid #ff2d2a;padding:14px 24px 16px;display:flex;flex-direction:column;justify-content:space-between}
+.ql{font-family:'Archivo Black',sans-serif;font-size:14px;letter-spacing:.12em;color:#ff2d2a}
+.qt{font-family:'Inter',sans-serif;font-weight:800;font-size:27px;line-height:1.2;letter-spacing:-.01em;color:#f4f0e6}
+.qa{font-family:'Archivo Black',sans-serif;font-size:12px;letter-spacing:.1em;color:#8a867c;line-height:1.4}
+.chart{position:absolute;left:508px;right:48px;top:206px;height:256px;z-index:5;background:rgba(10,10,14,.9);border-top:4px solid #ffcc00;padding:14px 18px 10px}
+.ctrow{display:flex;justify-content:space-between;align-items:center}
+.ct{font-family:'Archivo Black',sans-serif;font-size:13px;letter-spacing:.1em;color:#8a867c}
+.plotwrap{position:relative;margin-top:24px;height:184px;display:flex;gap:26px;padding:0 10px;border-bottom:0}
+.col{position:relative;flex:1;height:150px;border-bottom:2px solid #c8c4ba}
+.bar{position:absolute;left:8px;right:8px}
+.val{position:absolute;left:-6px;right:-6px;text-align:center;font-family:'Anton',sans-serif;font-size:21px;line-height:24px;white-space:nowrap;z-index:2}
+.yr{position:absolute;left:-10px;right:-10px;top:155px;text-align:center;font-family:'Archivo Black',sans-serif;font-size:14px;color:#cfcbc1;line-height:1.1}
+.yr .sub{display:block;font-size:9.5px;letter-spacing:.08em;color:#8a867c}
+.yr.hl, .yr.hl .sub{color:#ffcc00}
+.legend{display:flex;align-items:center;gap:6px;font-family:'Inter',sans-serif;font-weight:700;font-size:12px;color:#cfcbc1}
+.sw{width:12px;height:12px;display:inline-block}
+.strip{position:absolute;left:48px;right:48px;top:480px;height:120px;z-index:5;background:rgba(14,14,18,.94);border-top:4px solid #ffcc00;display:flex;align-items:center;gap:34px;padding:12px 28px}
+.wt{font-family:'Anton',sans-serif;font-size:40px;line-height:.95;color:#ffcc00;flex:0 0 auto}
+.mt{font-family:'Inter',sans-serif;font-weight:800;font-size:22px;line-height:1.22;letter-spacing:-.01em;color:#f4f0e6}
+.mt b{color:#ffcc00}
+</style></head>
+<body>
+<div class="topbar"></div>
+<div class="brand"><div class="logo">WHIP</div><div class="handle">@whipcampaigns</div><div class="brand-rule"></div></div>
+
+<div class="footer"><span>Sources: @USTradeRep post on X, Dec. 16 &middot; Census Bureau, U.S. trade in goods with China (goods only; 2026 = Jan.&ndash;Oct., latest data)</span><span>Whip illustration</span></div>
+<div class="tag"><span class="tl">FACT CHECK</span><span class="tc">&middot; TRADE</span></div>
+<div class="h1">CHINA GAP DOWN SHARPLY. <span class="y">&ldquo;$150B&rdquo; IS 10 MONTHS</span></div>
+<div class="quote">
+  <div class="ql">THE CLAIM</div>
+  <div class="qt">&ldquo;The U.S. trade deficit with China has dropped from $400 billion to nearly $150 billion.&rdquo;</div>
+  <div class="qa">OFFICE OF THE U.S. TRADE REPRESENTATIVE &middot; @USTRADEREP ON X &middot; DEC. 16</div>
+</div>
+<div class="chart">
+  <div class="ctrow"><div class="ct">THE RECORD &middot; U.S. GOODS DEFICIT WITH CHINA</div>
+  <div class="legend"><span class="sw" style="background:#ff2d2a"></span>Full year <span class="sw" style="background:#ffcc00;margin-left:10px"></span>10 months</div></div>
+  <div class="plotwrap"><div class="col"><div class="val" style="top:-18.6px;color:#ff2d2a">$418.2B</div><div class="bar" style="top:7.4px;height:142.6px;background:#ff2d2a"></div><div class="yr">2018<span class="sub">FULL YEAR</span></div></div><div class="col"><div class="val" style="top:22.8px;color:#ff2d2a">$297.0B</div><div class="bar" style="top:48.8px;height:101.2px;background:#ff2d2a"></div><div class="yr">2024<span class="sub">FULL YEAR</span></div></div><div class="col"><div class="val" style="top:54.9px;color:#ff2d2a">$202.7B</div><div class="bar" style="top:80.9px;height:69.1px;background:#ff2d2a"></div><div class="yr">2025<span class="sub">FULL YEAR</span></div></div><div class="col"><div class="val" style="top:72.1px;color:#ffcc00">$152.1B</div><div class="bar" style="top:98.1px;height:51.9px;background:repeating-linear-gradient(135deg,#ffcc00 0 10px,#c9a000 10px 14px)"></div><div class="yr hl">2026<span class="sub">JAN.&ndash;OCT. ONLY</span></div></div></div>
+</div>
+<div class="strip">
+  <div class="wt">WHAT THIS<br>MEANS</div>
+  <div class="mt">The deficit fell from $418.2B in 2018 to $202.7B in 2025. The <b>$152.1B covers only Jan.&ndash;Oct. 2026</b>; the same months of 2025 were $176.2B. Monthly gaps rose from $9.8B in March to $20.6B in October.</div>
+</div>
+
+<div class="grain"></div>
+</body></html>
