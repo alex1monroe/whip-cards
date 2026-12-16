@@ -1,0 +1,3 @@
+BREAKING: Four state attorneys general from both parties sued OpenAI, Anthropic, Google, Meta, SpaceX and Chinese AI firms in federal court, seeking to halt training of new frontier models until companies prove they're safe. No money sought.
+
+Should a court set the pace of AI?

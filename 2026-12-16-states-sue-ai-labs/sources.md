@@ -1,0 +1,11 @@
+# Four states sue frontier AI companies, BREAKING (Wed Dec 16, 2026), checked ~7:55 AM ET
+Beat: tech-ai. Suit filed in U.S. District Court for the District of Rhode Island.
+- Axios (Madison Mills), Dec 16, 2026: https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai
+  Verified: four AGs (two R, two D): Peter Neronha (RI), Raúl Torrez (NM), Russell Coleman (KY), John Formella (NH); filed in Rhode Island; targets OpenAI, Anthropic, Google, Meta, SpaceX, DeepSeek, Alibaba and others; expedited injunction halting training of new models until companies prove safe development; court-appointed safety monitors; mandatory incident disclosures; bar on confidentiality agreements blocking whistleblowers; bar on autonomous self-improvement; at least 10% of computing power to safety research; applies to frontier models in development, not common chatbots; no financial penalties; allegations from 16 whistleblowers and experts. Joint statement: "AI companies should not be their own safety inspectors. No company is above the law, and competitive pressure does not justify harming public safety."
+- NYT (Cecilia Kang), Dec 16, 2026, updated 6:54 AM ET: https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html
+  Verified: led by New Mexico; 110-page complaint; U.S. District Court for the District of Rhode Island; "ultrahazardous activity" theory plus public nuisance, negligence and federal child privacy law claims; complaint quote: "Defendants are playing Russian roulette with the lives of every resident in each of our states." Torrez statement: "Big Tech leaders have shown time and again that they cannot be trusted to self-regulate..."
+  Other side: OpenAI, Anthropic, Google, SpaceX, Meta and Alibaba "did not immediately respond to requests for comment" (NYT).
+- Party affiliation: Neronha (D), Torrez (D), Coleman (R), Formella (R); consistent with Axios's 2R/2D.
+- PRIMARY NOT YET FOUND: no press release on riag.ri.gov or nmdoj.gov (press-release list and /news feed checked ~7:50 AM ET); ag.ky.gov listing 404; doj.nh.gov fetch got 403. Complaint PDF not located (CourtListener search needs auth). Recheck before thread.
+- X: no post yet from @AGNeronha, @kyoag, @riag or @NewMexicoDOJ about the suit (checked ~7:50 AM ET). NH AG handle not confirmed.
+- Not used: CNBC, NBC (excluded sources).
