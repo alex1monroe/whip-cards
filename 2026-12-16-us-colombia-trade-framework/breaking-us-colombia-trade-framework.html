@@ -1,0 +1,91 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:'Anton';src:url('file:///usr/share/fonts/truetype/sand-box/google/Anton/Anton-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Archivo Black';src:url('file:///usr/share/fonts/truetype/sand-box/google/Archivo Black/ArchivoBlack-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Bebas Neue';src:url('file:///usr/share/fonts/truetype/sand-box/google/Bebas Neue/BebasNeue-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Medium.ttf') format('truetype');font-weight:500}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-SemiBold.ttf') format('truetype');font-weight:600}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Bold.ttf') format('truetype');font-weight:700}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-ExtraBold.ttf') format('truetype');font-weight:800}
+@font-face{font-family:'Barlow Condensed';src:url('file:///usr/share/fonts/truetype/sand-box/google/Barlow Condensed/BarlowCondensed-Black.ttf') format('truetype');font-weight:900}
+@font-face{font-family:'Inter';src:url('file:///usr/share/fonts/truetype/sand-box/google/Inter/Inter-VariableFont_opsz,wght.ttf') format('truetype');font-weight:100 900}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1200px;height:675px;background:#09090b;color:#f4f0e6;overflow:hidden;position:relative}
+body{font-family:'Barlow Condensed',sans-serif}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.045;mix-blend-mode:overlay;z-index:8;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.topbar{position:absolute;top:0;left:0;right:0;height:7px;background:linear-gradient(90deg,#ffcc00 0%,#ff2d2a 55%,#ffcc00 100%);z-index:4}
+.brand{position:absolute;top:28px;left:48px;right:48px;display:flex;align-items:center;gap:12px;z-index:4}
+.logo{background:#ffcc00;color:#09090b;font-family:'Archivo Black',sans-serif;font-size:15px;letter-spacing:.14em;padding:5px 10px 4px;line-height:1}
+.handle{color:#8a867c;font-weight:700;font-size:16px;letter-spacing:.16em;text-transform:uppercase}
+.brand-rule{flex:1;height:1px;background:#222226;margin-left:8px}
+.footer{position:absolute;left:48px;right:48px;bottom:14px;z-index:4;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #1c1c20;padding-top:8px;font-family:'Inter',sans-serif;font-size:11px;font-weight:500;letter-spacing:.04em;color:#6c6a64}
+
+body{background:radial-gradient(ellipse at 70% 38%,#0a4a3a 0%,#0b2a2a 42%,#09090b 84%)}
+.tag{position:absolute;top:70px;left:48px;display:flex;align-items:center;gap:12px;background:#141418;border:2px solid #ff2d2a;font-family:'Archivo Black',sans-serif;font-size:17px;letter-spacing:.14em;padding:6px 14px 5px;z-index:5}
+.tl{color:#ff2d2a} .tc{color:#f4f0e6} .y{color:#ffcc00} .r{color:#ff2d2a}
+.h1{position:absolute;left:48px;right:48px;top:112px;font-family:'Anton',sans-serif;font-size:54px;line-height:1.0;color:#f4f0e6;letter-spacing:.01em;z-index:5;white-space:nowrap}
+.panel{position:absolute;left:48px;right:48px;top:196px;height:272px;z-index:5;background:rgba(10,10,14,.92);border-top:4px solid #c8c4ba;display:flex;align-items:stretch}
+.sk{font-family:'Archivo Black',sans-serif;font-size:13px;letter-spacing:.12em;color:#8a867c}
+.pen{flex:0 0 auto;width:400px;border-right:5px solid #ffcc00;padding:14px 22px 0}
+.tl2{position:relative;margin-top:10px}
+.tl2:before{content:'';position:absolute;left:8px;top:10px;bottom:16px;width:3px;background:#3a3a44}
+.step{position:relative;display:flex;gap:14px;align-items:flex-start;margin-bottom:9px}
+.dot{flex:0 0 19px;height:19px;border-radius:50%;background:#141418;border:3px solid #ffcc00;z-index:2;margin-top:1px}
+.dot.on{background:#ff2d2a;border-color:#ff2d2a}
+.dot.done{background:#ffcc00}
+.sd{font-family:'Archivo Black',sans-serif;font-size:13px;letter-spacing:.1em;color:#ffcc00}
+.sx{font-family:'Inter',sans-serif;font-weight:800;font-size:15px;line-height:1.18;color:#f4f0e6;margin-top:2px}
+.chg{flex:1;padding:12px 22px 0}
+.dh{font-family:'Anton',sans-serif;font-size:26px;color:#f4f0e6;letter-spacing:.02em;margin-bottom:6px}
+.strip{position:absolute;left:48px;right:48px;top:484px;height:118px;z-index:5;background:rgba(14,14,18,.94);border-top:4px solid #ffcc00;display:flex;align-items:center;gap:34px;padding:12px 28px}
+.wt{font-family:'Anton',sans-serif;font-size:40px;line-height:.95;color:#ffcc00;flex:0 0 auto}
+.mt{font-family:'Inter',sans-serif;font-weight:800;font-size:21px;line-height:1.2;letter-spacing:-.01em;color:#f4f0e6}
+.mt b{color:#ffcc00}
+
+.side{flex:1;padding:14px 22px 0;border-right:2px solid #2a2a30}
+.side.co{border-left:6px solid #ffcc00}
+.hd{font-family:'Archivo Black',sans-serif;font-size:14px;letter-spacing:.1em;color:#8a867c;margin-bottom:10px}
+.arrow{font-family:'Anton',sans-serif;font-size:28px;letter-spacing:.02em;color:#f4f0e6;margin-right:6px}
+.li{display:flex;gap:10px;align-items:flex-start;font-family:'Inter',sans-serif;font-weight:800;font-size:16px;line-height:1.2;color:#f4f0e6;margin-bottom:10px}
+.li b{color:#ffcc00}
+.bx{flex:0 0 12px;height:12px;background:#ffcc00;margin-top:4px}
+.us .bx{background:#6fd3ff}
+.nb{display:inline-block;margin-top:6px;font-family:'Archivo Black',sans-serif;font-size:12px;letter-spacing:.08em;color:#ff2d2a;border:2px solid #ff2d2a;padding:4px 8px 3px}
+.stat{flex:0 0 250px;padding:16px 22px 0}
+.big{font-family:'Anton',sans-serif;font-size:76px;line-height:1;color:#ffcc00;margin-top:4px}
+.sk2{font-family:'Archivo Black',sans-serif;font-size:11px;letter-spacing:.1em;color:#8a867c;margin-top:2px}
+.st2{font-family:'Archivo Black',sans-serif;font-size:13px;letter-spacing:.06em;color:#f4f0e6;margin-top:22px;line-height:1.8}
+.ok{color:#ffcc00} .nx{color:#6fd3ff}
+</style></head>
+<body>
+<div class="topbar"></div>
+<div class="brand"><div class="logo">WHIP</div><div class="handle">@whipcampaigns</div><div class="brand-rule"></div></div>
+
+<div class="footer"><span>Sources: White House joint statement and USTR fact sheet, Dec. 16, 2026; @USTradeRep on X</span><span>Whip illustration</span></div>
+<div class="tag"><span class="tl">BREAKING</span><span class="tc">&middot; GLOBAL TRADE &middot; COLOMBIA</span></div>
+<div class="h1">U.S.&ndash;COLOMBIA DEAL: <span class="y">FARM TARIFFS</span> GO TO ZERO</div>
+<div class="panel">
+  <div class="side co">
+    <div class="hd"><span class="arrow">COLOMBIA</span> COMMITS TO</div>
+    <div class="li"><span class="bx"></span><span>Eliminate remaining tariffs and quotas on U.S. farm goods</span></div><div class="li"><span class="bx"></span><span>Remove barriers to U.S. ethanol and dairy</span></div><div class="li"><span class="bx"></span><span>Accept U.S. auto standards</span></div><div class="li"><span class="bx"></span><span>No digital services taxes</span></div>
+  </div>
+  <div class="side us">
+    <div class="hd"><span class="arrow">U.S.</span> COMMITS TO</div>
+    <div class="li"><span class="bx"></span><span>Preferential or most-favored-nation treatment for <b>certain</b> Colombian exports</span></div><div class="li"><span class="bx"></span><span>Take Colombia&rsquo;s commitments into account in some tariff actions</span></div>
+    <div class="nb">No specific Colombian goods named</div>
+  </div>
+  <div class="stat">
+    <div class="sk">TWO-WAY TRADE, 2025</div>
+    <div class="big">$54B+</div>
+    <div class="sk2">GOODS AND SERVICES (USTR)</div>
+    <div class="st2"><span class="ok">DEC. 16</span> FRAMEWORK<br><span class="nx">COMING WEEKS</span> FINAL TEXT</div>
+  </div>
+</div>
+<div class="strip">
+  <div class="wt">WHAT THIS<br>MEANS</div>
+  <div class="mt">U.S. farm exports to Colombia would face <b>no tariffs or quotas.</b> The deal names no tariff cuts on Colombian goods like coffee or flowers, and it isn&rsquo;t final yet.</div>
+</div>
+
+<div class="grain"></div>
+</body></html>
