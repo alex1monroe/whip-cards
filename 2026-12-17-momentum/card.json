@@ -1,0 +1,79 @@
+{
+  "output": "card.png",
+  "kicker": "WHIP DATA · DEC. 15 TO 16",
+  "headline": "ISSUE MOMENTUM",
+  "headline_accent": "BORDER HEAT DOUBLES",
+  "dek": "Online heat changes from Dec. 15 to Dec. 16, next to what voters rank highest.",
+  "graphic": {
+    "type": "momentum",
+    "sections": [
+      {
+        "kind": "up",
+        "title": "HEATING UP",
+        "rows": [
+          [
+            "UP 103%",
+            "Southern border security & wall (No. 38 to No. 14)"
+          ],
+          [
+            "UP 36%",
+            "Housing shortage & rents"
+          ],
+          [
+            "UP 28%",
+            "Assault weapon bans & checks"
+          ]
+        ]
+      },
+      {
+        "kind": "hot",
+        "title": "HOT, HOLDING",
+        "rows": [
+          [
+            "NO. 1",
+            "Israel, Gaza & Middle East aid (up 1%)"
+          ],
+          [
+            "NO. 2",
+            "Mental health & youth crisis (up 7%)"
+          ],
+          [
+            "NO. 3",
+            "Abortion access & reproductive freedom (up 2%)"
+          ]
+        ]
+      },
+      {
+        "kind": "down",
+        "title": "COOLING OFF",
+        "rows": [
+          [
+            "DOWN 28%",
+            "Grocery inflation & price gouging"
+          ],
+          [
+            "DOWN 19%",
+            "Asylum reform & expedited removal"
+          ],
+          [
+            "DOWN 16%",
+            "Congressional stock trading & ethics"
+          ]
+        ]
+      }
+    ]
+  },
+  "means": [
+    {
+      "label": "Online vs. voters:",
+      "text": "Housing shortage & rents, No. 4 of 61 with voters (polling as of Dec. 7), heated up. Electricity bills & data centers, voters' No. 1 single issue, ranked No. 11 online on Dec. 16. Cost of living leads as a category."
+    },
+    {
+      "label": "Comparable days:",
+      "text": "58 issues had heat on both Dec. 15 and Dec. 16, with similar total volume. Movers limited to issues with at least 500 messages both days."
+    }
+  ],
+  "date": "Dec. 17, 2026",
+  "sources": "Whip data: online heat is relative within each day; change compares Dec. 15 and Dec. 16, 2026. Voter priority from polling as of Dec. 7, 2026. Source: api.whipcampaigns.com/civic, pulled Dec. 17, 2026.",
+  "footer_right": "Whip data"
+}
