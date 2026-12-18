@@ -1,0 +1,79 @@
+{
+  "output": "card.png",
+  "kicker": "WHIP DATA · DEC. 16 TO 17",
+  "headline": "ISSUE MOMENTUM",
+  "headline_accent": "IRAN WAR HEAT JUMPS 33%",
+  "dek": "Online heat changes from Dec. 16 to Dec. 17, next to what voters rank highest.",
+  "graphic": {
+    "type": "momentum",
+    "sections": [
+      {
+        "kind": "up",
+        "title": "HEATING UP",
+        "rows": [
+          [
+            "UP 33%",
+            "War with Iran (No. 29 to No. 15)"
+          ],
+          [
+            "UP 25%",
+            "Medicare for All & single-payer"
+          ],
+          [
+            "UP 19%",
+            "AI chips & export controls (No. 22 to No. 12)"
+          ]
+        ]
+      },
+      {
+        "kind": "hot",
+        "title": "HOT, HOLDING",
+        "rows": [
+          [
+            "NO. 1",
+            "Israel, Gaza & Middle East aid (flat)"
+          ],
+          [
+            "NO. 2",
+            "Abortion access & reproductive freedom (up 3%)"
+          ],
+          [
+            "NO. 3",
+            "Ukraine aid & NATO commitments (up 3%)"
+          ]
+        ]
+      },
+      {
+        "kind": "down",
+        "title": "COOLING OFF",
+        "rows": [
+          [
+            "DOWN 30%",
+            "Childcare costs & paid family leave"
+          ],
+          [
+            "DOWN 28%",
+            "Southern border security & wall"
+          ],
+          [
+            "DOWN 22%",
+            "Housing shortage & rents"
+          ]
+        ]
+      }
+    ]
+  },
+  "means": [
+    {
+      "label": "Online vs. voters:",
+      "text": "Health care costs & insurance premiums, voters' No. 1 single issue (polling as of Dec. 14), ranked No. 14 online on Dec. 17. Jobs, wages & the economy rose to No. 6 online. Cost of living leads as a category."
+    },
+    {
+      "label": "Kalshi & volume:",
+      "text": "59 issues had heat on Dec. 17 vs. 63 on Dec. 16 (-5% volume; movers >= 1,000 messages both days). Kalshi (Dec. 17): chip export law before Jan. 1, 2027 at 15% (+2pp); Jan. 2027 Fed 25bp hike at 83% (+4pp)."
+    }
+  ],
+  "date": "Dec. 18, 2026",
+  "sources": "Whip data: online heat is relative within each day; change compares Dec. 16 and Dec. 17, 2026. Voter priority from polling as of Dec. 14, 2026. Kalshi complete-day prices as of Dec. 17, 2026. Sources: api.whipcampaigns.com/civic; Kalshi.",
+  "footer_right": "Whip data"
+}
