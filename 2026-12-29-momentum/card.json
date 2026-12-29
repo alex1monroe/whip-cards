@@ -1,0 +1,71 @@
+{
+ "output": "card.png",
+ "kicker": "WHIP DATA · DEC. 28",
+ "headline": "ISSUE MOMENTUM",
+ "headline_accent": "FOREIGN AFFAIRS & TRADE LEADS HEAT",
+ "dek": "Where online attention sat on Dec. 28, next to what voters rank highest.",
+ "graphic": {
+  "type": "momentum",
+  "sections": [
+   {
+    "kind": "up",
+    "title": "TOP ONLINE HEAT · DEC. 28",
+    "rows": [
+     [
+      "NO. 1",
+      "Foreign Affairs & Trade"
+     ],
+     [
+      "NO. 2",
+      "Civil Rights & Human Rights"
+     ],
+     [
+      "NO. 3",
+      "National Security & Homeland Defense"
+     ],
+     [
+      "NO. 4",
+      "Agriculture, Food & Animals"
+     ],
+     [
+      "NO. 5",
+      "Technology, Data & Telecom"
+     ]
+    ]
+   },
+   {
+    "kind": "hot",
+    "title": "VOTERS' TOP PRIORITY",
+    "rows": [
+     [
+      "NO. 1",
+      "Cost of Living (category; polling as of Dec. 21)"
+     ]
+    ]
+   },
+   {
+    "kind": "down",
+    "title": "KALSHI · DEC. 28 CLOSE",
+    "rows": [
+     [
+      "94%",
+      "Export Controls Modernization Act becomes law without Trump's signature"
+     ]
+    ]
+   }
+  ]
+ },
+ "means": [
+  {
+   "label": "Online vs. voters:",
+   "text": "Foreign Affairs & Trade ranks No. 10 of 28 in voter priority. Cost of Living, voters' No. 1, ranked No. 10 of 28 in online heat on Dec. 28."
+  },
+  {
+   "label": "Note:",
+   "text": "Rankings are of 28 issue categories. Kalshi prices are market odds, not a Whip forecast."
+  }
+ ],
+ "date": "Dec. 29, 2026",
+ "sources": "Whip data: heat is relative within the day; Dec. 27 had lighter volume. Heat covers Dec. 28, 2026. Voter priority from polling as of Dec. 21, 2026. Kalshi complete-day price as of Dec. 28, 2026. Sources: api.whipcampaigns.com/civic; Kalshi.",
+ "footer_right": "Whip data"
+}
