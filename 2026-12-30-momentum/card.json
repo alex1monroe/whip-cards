@@ -1,0 +1,79 @@
+{
+ "output": "card.png",
+ "kicker": "WHIP DATA · DEC. 29",
+ "headline": "ISSUE MOMENTUM",
+ "headline_accent": "CIVIL RIGHTS TAKES NO. 1",
+ "dek": "How online attention moved from Dec. 28 to Dec. 29, next to what voters rank highest.",
+ "graphic": {
+  "type": "momentum",
+  "sections": [
+   {
+    "kind": "up",
+    "title": "HEATING UP",
+    "rows": [
+     [
+      "72.8→80.4",
+      "Municipal & Local Government (category)"
+     ],
+     [
+      "46.7→55.4",
+      "Property & income tax relief (issue)"
+     ],
+     [
+      "82.6→85.9",
+      "Taxation & Revenue (category)"
+     ]
+    ]
+   },
+   {
+    "kind": "hot",
+    "title": "HOT",
+    "rows": [
+     [
+      "98.9→100",
+      "Civil Rights & Human Rights (category, now No. 1)"
+     ],
+     [
+      "100→98.9",
+      "Foreign Affairs & Trade (category)"
+     ],
+     [
+      "95.7→94.6",
+      "National Security & Homeland Defense (category)"
+     ]
+    ]
+   },
+   {
+    "kind": "down",
+    "title": "COOLING OFF",
+    "rows": [
+     [
+      "90.2→73.9",
+      "AI chips & export controls (issue)"
+     ],
+     [
+      "83.7→70.7",
+      "War with Iran (issue)"
+     ],
+     [
+      "94.6→89.1",
+      "Agriculture, Food & Animals (category)"
+     ]
+    ]
+   }
+  ]
+ },
+ "means": [
+  {
+   "label": "Online vs. voters:",
+   "text": "Cost of Living, voters' No. 1 category (polling as of Dec. 21), ranked No. 11 of 28 categories in online heat on Dec. 29 (76.1→78.3)."
+  },
+  {
+   "label": "Note:",
+   "text": "Heat is scored 0–100 relative to other issues within each day. Dec. 28 and Dec. 29 had similar volume (29 issues each; about 188K vs. 184K messages)."
+  }
+ ],
+ "date": "Dec. 30, 2026",
+ "sources": "Whip data: heat covers Dec. 28 and Dec. 29, 2026; relative within each day. Voter priority from polling as of Dec. 21, 2026. Source: api.whipcampaigns.com/civic.",
+ "footer_right": "Whip data"
+}
