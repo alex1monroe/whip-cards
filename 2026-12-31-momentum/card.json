@@ -1,0 +1,79 @@
+{
+ "output": "card.png",
+ "kicker": "WHIP DATA · DEC. 30",
+ "headline": "ISSUE MOMENTUM",
+ "headline_accent": "EDUCATION HEATS UP",
+ "dek": "How online attention moved from Dec. 29 to Dec. 30, next to what voters rank highest.",
+ "graphic": {
+  "type": "momentum",
+  "sections": [
+   {
+    "kind": "up",
+    "title": "HEATING UP",
+    "rows": [
+     [
+      "25.0→34.4",
+      "Title IX, athletics & youth care (issue)"
+     ],
+     [
+      "69.6→76.3",
+      "Education (category)"
+     ],
+     [
+      "33.7→39.8",
+      "State Budget, Bonds & Finance (category)"
+     ]
+    ]
+   },
+   {
+    "kind": "hot",
+    "title": "HOT",
+    "rows": [
+     [
+      "100→100",
+      "Civil Rights & Human Rights (category, holds No. 1)"
+     ],
+     [
+      "98.9→98.9",
+      "Foreign Affairs & Trade (category)"
+     ],
+     [
+      "93.5→95.7",
+      "Technology, Data & Telecom (category)"
+     ]
+    ]
+   },
+   {
+    "kind": "down",
+    "title": "COOLING OFF",
+    "rows": [
+     [
+      "73.9→60.2",
+      "AI chips & export controls (issue)"
+     ],
+     [
+      "26.1→18.3",
+      "Air traffic control & aviation safety (issue)"
+     ],
+     [
+      "94.6→89.3",
+      "National Security & Homeland Defense (category)"
+     ]
+    ]
+   }
+  ]
+ },
+ "means": [
+  {
+   "label": "Online vs. voters:",
+   "text": "Cost of Living, voters' No. 1 category (polling as of Dec. 21), ranked No. 10 of 28 categories in online heat on Dec. 30 (78.3→79.6)."
+  },
+  {
+   "label": "Note:",
+   "text": "Heat is scored 0–100 relative to other issues within each day. Dec. 29 and Dec. 30 had similar volume (29 issues each; about 184K vs. 186K messages)."
+  }
+ ],
+ "date": "Dec. 31, 2026",
+ "sources": "Whip data: heat covers Dec. 29 and Dec. 30, 2026; relative within each day. Voter priority from polling as of Dec. 21, 2026. Source: api.whipcampaigns.com/civic.",
+ "footer_right": "Whip data"
+}
