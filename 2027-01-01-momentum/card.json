@@ -1,0 +1,79 @@
+{
+ "output": "card.png",
+ "kicker": "WHIP DATA · DEC. 31",
+ "headline": "ISSUE MOMENTUM",
+ "headline_accent": "LABOR HEATS UP",
+ "dek": "How online attention moved from Dec. 30 to Dec. 31, next to what voters rank highest.",
+ "graphic": {
+  "type": "momentum",
+  "sections": [
+   {
+    "kind": "up",
+    "title": "HEATING UP",
+    "rows": [
+     [
+      "69.9→81.7",
+      "Labor, Employment & Workforce (category)"
+     ],
+     [
+      "66.7→74.2",
+      "Labor unions & minimum wage (issue)"
+     ],
+     [
+      "53.8→60.2",
+      "Gasoline prices & refinery costs (issue)"
+     ]
+    ]
+   },
+   {
+    "kind": "hot",
+    "title": "HOT",
+    "rows": [
+     [
+      "100→100",
+      "Civil Rights & Human Rights (category, holds No. 1)"
+     ],
+     [
+      "98.9→98.9",
+      "Foreign Affairs & Trade (category)"
+     ],
+     [
+      "95.7→95.7",
+      "Technology, Data & Telecom (category)"
+     ]
+    ]
+   },
+   {
+    "kind": "down",
+    "title": "COOLING OFF",
+    "rows": [
+     [
+      "91.4→72.0",
+      "U.S. military action against Cuba (issue)"
+     ],
+     [
+      "76.3→66.7",
+      "Education (category)"
+     ],
+     [
+      "82.8→76.3",
+      "Municipal & Local Government (category)"
+     ]
+    ]
+   }
+  ]
+ },
+ "means": [
+  {
+   "label": "Online vs. voters:",
+   "text": "Cost of Living, voters' No. 1 category (polling as of Dec. 21), ranked No. 11 of 28 categories in online heat on Dec. 31 (79.6→78.5)."
+  },
+  {
+   "label": "Note:",
+   "text": "Heat is scored 0–100 relative to other issues within each day. Dec. 30 and Dec. 31 had similar volume (29 issues each; about 186K vs. 179K messages)."
+  }
+ ],
+ "date": "Jan. 1, 2027",
+ "sources": "Whip data: heat covers Dec. 30 and Dec. 31, 2026; relative within each day. Voter priority from polling as of Dec. 21, 2026. Source: api.whipcampaigns.com/civic.",
+ "footer_right": "Whip data"
+}
